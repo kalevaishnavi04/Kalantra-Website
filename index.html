@@ -4,65 +4,119 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#050505" />
-  <meta name="description" content="Kalantra — Supreme Superintelligence. A new dimension of intelligent creation." />
+  <meta name="description" content="Kalantra — Supreme Superintelligence. Beyond Intelligence. Beyond Imagination. Coming soon." />
   <title>KALANTRA — Supreme Superintelligence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <canvas id="net" aria-hidden="true"></canvas>
   <div class="noise"></div>
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Kalantra home"><img src="assets/kalantra-logo.webp" alt="Kalantra — Supreme Superintelligence logo"></a>
+  <div class="progress" aria-hidden="true"><i></i></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Kalantra home"><img src="assets/kalantra-emblem.png" alt="" width="46" height="46"><span class="brand-word">KALANTRA</span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="#vision">Vision</a><a href="#capabilities">Capabilities</a><a href="#approach">Our approach</a>
-      <a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
+      <a href="#soon">Coming soon</a>
+      <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-      <div class="hero-content reveal">
-        <div class="eyebrow"><span class="eyebrow-line"></span> THE NEXT DIMENSION OF INTELLIGENCE</div>
-        <h1>Beyond the<br><em>known.</em> Into the<br><span class="gold-text">infinite.</span></h1>
-        <p class="hero-copy">We bring intelligence, creativity and technology together to shape what comes next.</p>
-        <div class="hero-actions"><a class="button button-gold" href="#capabilities">Explore our universe <span>↗</span></a><a class="text-link" href="#vision">Discover Kalantra <span>↓</span></a></div>
-      </div>
-      <div class="hero-mark"><img src="assets/kalantra-logo.webp" alt="Kalantra emblem and wordmark"></div>
-      <div class="hero-bottom"><span>INNOVATION WITHOUT LIMITS</span><span class="scroll-cue"><i></i> SCROLL TO EXPLORE</span><span>01 / 04</span></div>
-    </section>
+    <!-- 1. Entry: logo + brand name. Scrolling zooms the logo out and the tagline in. -->
+    <section class="stage" id="top">
+      <div class="stage-sticky">
+        <div class="hero-glow" id="heroGlow"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
 
-    <section class="intro section" id="vision">
-      <div class="section-kicker reveal">01 — OUR VISION</div>
-      <div class="intro-grid">
-        <h2 class="reveal">Intelligence is<br>the <span class="gold-text">beginning.</span></h2>
-        <div class="intro-text reveal"><p class="large-copy">The future isn't something we wait for. It's something we create.</p><p>Kalantra is built around a simple belief: powerful technology should unlock more human imagination. We are exploring a connected world of intelligent tools for creating, communicating and protecting digital experiences.</p><a class="under-link" href="#capabilities">See what we're building <span>↗</span></a></div>
-      </div>
-      <div class="rule"></div>
-      <div class="principles"><div class="principle reveal"><span>01</span><h3>Imagine</h3><p>Turn ambitious ideas into new possibilities.</p></div><div class="principle reveal"><span>02</span><h3>Connect</h3><p>Make communication feel more natural and human.</p></div><div class="principle reveal"><span>03</span><h3>Protect</h3><p>Build trust into the digital world we create.</p></div></div>
-    </section>
+        <div class="logo-lock" id="logoLock">
+          <img class="logo-emblem" src="assets/kalantra-emblem.png" alt="Kalantra emblem">
+          <div class="logo-word">KALANTRA</div>
+          <div class="logo-sub">SUPREME SUPERINTELLIGENCE</div>
+        </div>
 
-    <section class="capabilities section" id="capabilities">
-      <div class="section-heading"><div class="section-kicker reveal">02 — WHAT WE'RE EXPLORING</div><h2 class="reveal">One vision.<br><span class="gold-text">Many possibilities.</span></h2><p class="section-description reveal">A growing ecosystem of AI-powered capabilities designed to move ideas forward.</p></div>
-      <div class="capability-grid">
-        <article class="cap-card reveal"><div class="card-top"><span>01 / CREATE</span><span class="card-icon">✳</span></div><div class="abstract-art art-video"><div class="art-frame"><div class="play">▶</div><i></i><b></b></div></div><h3>Video generation<br>& enhancement</h3><p>Transform concepts into compelling visual stories and elevate the way video is experienced.</p><a href="#contact" aria-label="Ask about video generation">↗</a></article>
-        <article class="cap-card reveal"><div class="card-top"><span>02 / IMAGINE</span><span class="card-icon">◈</span></div><div class="abstract-art art-image"><div class="image-orb"></div><div class="image-ring"></div></div><h3>Image generation</h3><p>Explore new visual directions with intelligent image creation and creative possibilities.</p><a href="#contact" aria-label="Ask about image generation">↗</a></article>
-        <article class="cap-card reveal"><div class="card-top"><span>03 / COMMUNICATE</span><span class="card-icon">⌁</span></div><div class="abstract-art art-voice"><div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><h3>Voice translation</h3><p>Help ideas travel further through expressive, multilingual voice experiences.</p><a href="#contact" aria-label="Ask about voice translation">↗</a></article>
-        <article class="cap-card reveal"><div class="card-top"><span>04 / SYNCHRONIZE</span><span class="card-icon">◎</span></div><div class="abstract-art art-lipsync"><div class="sync-circle"><div class="sync-core"></div></div><span class="sync-dot"></span></div><h3>AI lip sync</h3><p>Bring translated speech and visual expression closer together with synchronized experiences.</p><a href="#contact" aria-label="Ask about AI lip sync">↗</a></article>
-        <article class="cap-card reveal"><div class="card-top"><span>05 / ASSIST</span><span class="card-icon">✧</span></div><div class="abstract-art art-assistant"><div class="assistant-core">K</div><div class="assistant-pulse"></div><span class="spark s1">✦</span><span class="spark s2">✧</span></div><h3>AI assistant</h3><p>Make information easier to explore with intelligent, context-aware assistance.</p><a href="#contact" aria-label="Ask about AI assistant">↗</a></article>
-        <article class="cap-card reveal"><div class="card-top"><span>06 / PROTECT</span><span class="card-icon">⟡</span></div><div class="abstract-art art-security"><div class="shield"><span>✧</span></div><div class="scan-line"></div></div><h3>Anti-piracy & watermarking</h3><p>Explore digital content protection through invisible watermarking and authenticity signals.</p><a href="#contact" aria-label="Ask about content protection">↗</a></article>
+        <div class="tagline-wrap" id="tagline">
+          <p class="tagline"><span>Beyond Intelligence.</span> <span>Beyond Imagination.</span> <span class="gold-text">Welcome to Kalantra.</span></p>
+        </div>
+
+        <div class="scroll-cue" id="scrollCue"><i></i> SCROLL</div>
       </div>
     </section>
 
-    <section class="statement section" id="approach"><div class="statement-glow"></div><div class="section-kicker reveal">03 — THE KALANTRA APPROACH</div><p class="statement-line reveal">Not just smarter tools.<br><span class="gold-text">A more imaginative future.</span></p><div class="statement-bottom reveal"><p>We look at technology as a canvas — bringing disciplines together to make experiences more intuitive, expressive and meaningful.</p><span>THINK FORWARD. BUILD BEYOND.</span></div></section>
+    <!-- 2. The oracle: a command goes in, an answer appears -->
+    <section class="oracle" id="oracle">
+      <canvas id="vortex" aria-hidden="true"></canvas>
+      <div class="oracle-inner zoomin">
+        <p class="oracle-kicker">SPEAK. IT ANSWERS.</p>
+        <form class="spell" id="spell" autocomplete="off">
+          <input id="spellInput" name="command" type="text" maxlength="200" aria-label="Your command" placeholder="Speak your command…">
+          <button type="submit" aria-label="Cast">✦</button>
+        </form>
+        <div class="spell-out" id="spellOut" aria-live="polite"></div>
+        <div class="whispers" aria-label="Try a command">
+          <button type="button" data-q="Show me what comes next">Show me what comes next</button>
+          <button type="button" data-q="Turn my idea into something real">Turn my idea into something real</button>
+          <button type="button" data-q="Reveal what I can't see yet">Reveal what I can't see yet</button>
+        </div>
+      </div>
+    </section>
 
-    <section class="contact section" id="contact"><div class="contact-orb"></div><div class="section-kicker reveal">04 — START A CONVERSATION</div><div class="contact-content reveal"><h2>Have a vision?<br><span class="gold-text">Let's shape it.</span></h2><p>Every meaningful future begins with a conversation.</p><a class="button button-gold" href="mailto:hello@kalantra.ai?subject=Let's%20connect%20with%20Kalantra">Connect with us <span>↗</span></a></div><div class="contact-wordmark">KALANTRA<span>SUPREME SUPERINTELLIGENCE</span></div></section>
+    <!-- 3. Coming soon (end of site) -->
+    <section class="soon" id="soon">
+      <div class="soon-glow"></div>
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="soon-inner zoomin">
+        <h2 class="soon-kicker" data-split>THE FUTURE IS LOADING.</h2>
+        <div class="loadbar" aria-hidden="true"><i></i></div>
+        <p class="soon-big" data-split>COMING SOON.</p>
+        <p class="soon-line">A New Era of Intelligence Is About to Begin.</p>
+        <div class="soon-brand">KALANTRA <b>—</b> SUPREME SUPERINTELLIGENCE</div>
+      </div>
+    </section>
+
+    <!-- 4. Contact (bottom of the page) -->
+    <section class="contact-strip" id="contact">
+      <div class="contact-strip-inner zoomin">
+        <p class="oracle-kicker">GET IN TOUCH</p>
+        <h2 class="contact-strip-title">Let's <span class="gold-text">talk.</span></h2>
+        <form class="inquiry" id="contactForm" novalidate>
+          <label for="cfName">Name<input id="cfName" name="name" type="text" autocomplete="name" required placeholder="Your name"></label>
+          <label for="cfPhone">Phone number<input id="cfPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+91 98765 43210"></label>
+          <label for="cfMsg">Message / inquiry<textarea id="cfMsg" name="message" rows="4" required placeholder="What would you like to ask or build?"></textarea></label>
+          <input class="hp" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button button-gold" type="submit">Send inquiry <span>↗</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+        <p class="or-line">Or write to us directly</p>
+        <div class="people">
+          <article class="person">
+            <h3>Dhanyasi Prem Sagar</h3>
+            <p class="person-mail">dhanyasipremsagar@gmail.com</p>
+            <div class="person-actions">
+              <a class="button button-gold" href="mailto:dhanyasipremsagar@gmail.com">Email <span>↗</span></a>
+              <button class="copy" type="button" data-copy="dhanyasipremsagar@gmail.com">Copy address</button>
+            </div>
+          </article>
+          <article class="person">
+            <h3>Navneet Raj</h3>
+            <p class="person-mail">navneetrajraghuvanshi@gmail.com</p>
+            <div class="person-actions">
+              <a class="button button-gold" href="mailto:navneetrajraghuvanshi@gmail.com">Email <span>↗</span></a>
+              <button class="copy" type="button" data-copy="navneetrajraghuvanshi@gmail.com">Copy address</button>
+            </div>
+          </article>
+        </div>
+        <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer"><a href="#top" class="footer-brand">KALANTRA<span>SUPREME SUPERINTELLIGENCE</span></a><span>© <span id="year"></span> Kalantra. All rights reserved.</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+  <footer class="footer"><span>© <span id="year"></span> Kalantra. All rights reserved.</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
   <script src="script.js"></script>
 </body>
 </html>
