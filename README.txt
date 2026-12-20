@@ -51,3 +51,7 @@ v6: more company pages.
 - Forms: contact, early access and careers all open the visitor's email app addressed to both contacts. To receive them directly instead, set FORM_ENDPOINT / ENDPOINTS in script.js.
 - The Privacy Policy is a plain draft. Please have it reviewed before launch.
 - Careers shows "no open positions" until you add real jobs. About has no story text or team photos yet because none were provided.
+
+v7: removed the Plans and Coming soon sections (and all links to them). Rewrote the page copy in a more descriptive voice. Wording is still careful: everything is described as planned, and no launch date is stated.
+
+v8: built on the founder's updated code. His scroll-driven TANTRA reveal (aperture, light wave, title letters), smoother scroll and blue/gold particles are kept exactly as he wrote them. On top: SEO head, About, Capabilities, Use cases, FAQ, Waitlist, Careers, Privacy, 404. The Vercel analytics line was removed (this site runs on Render).
