@@ -87,9 +87,9 @@ addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd
    Keep keys and provider details on that server so nothing about the engine reaches the browser.
    While it is empty, the page shows placeholder lines so the experience can be previewed. */
 (function(){
-  if(!document.getElementById('oracle'))return;
+  if(!document.getElementById('tantra'))return;
   const MAGIC_ENDPOINT='';
-  const sec=document.getElementById('oracle'),cv=document.getElementById('vortex'),ctx=cv.getContext('2d');
+  const sec=document.getElementById('tantra'),cv=document.getElementById('vortex'),ctx=cv.getContext('2d');
   const form=document.getElementById('spell'),inp=document.getElementById('spellInput'),out=document.getElementById('spellOut'),btn=form.querySelector('button');
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W,H,dpr,cx,cy,R,P=[],mode='idle',flash=0,vis=false,busy=false,raf=0;
@@ -161,4 +161,39 @@ addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd
     const body='Name: '+d.name+'\nPhone: '+d.phone+'\n\n'+d.message;
     location.href='mailto:'+TO+'?cc='+CC+'&subject='+encodeURIComponent('Inquiry from '+d.name)+'&body='+encodeURIComponent(body);
     say('Your email app should open with the message ready. Press send there to finish.');btn.disabled=false});
+})();
+
+/* Early access and careers forms (class "mailform").
+   Set an endpoint below to receive submissions on a form service. Leave it empty and the visitor's email app opens with the message ready. */
+(function(){
+  const ENDPOINTS={waitlist:'',careers:''},TO='dhanyasipremsagar@gmail.com',CC='navneetrajraghuvanshi@gmail.com';
+  document.querySelectorAll('form.mailform').forEach(f=>{
+    const st=f.querySelector('.form-status'),kind=f.dataset.kind,btn=f.querySelector('button[type=submit]');
+    const say=(t,err)=>{st.textContent=t;st.className='form-status'+(err?' error':'')};
+    const fields=()=>[...f.querySelectorAll('input,textarea')].filter(el=>el.name&&el.name!=='company');
+    f.addEventListener('submit',async e=>{
+      e.preventDefault();if(f.querySelector('[name=company]').value)return;
+      let bad=false;
+      fields().forEach(el=>{
+        const v=el.value.trim();let ok=true;
+        if(el.required&&!v)ok=false;
+        else if(v&&el.type==='email')ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+        else if(v&&el.type==='tel')ok=/^[+\d][\d\s()-]{6,}$/.test(v);
+        else if(v&&el.type==='url')ok=/^https?:\/\/\S+\.\S+/.test(v);
+        el.classList.toggle('invalid',!ok);if(!ok)bad=true});
+      if(bad){say('Please check the highlighted fields.',true);return}
+      const data={};fields().forEach(el=>{if(el.value.trim())data[el.name]=el.value.trim()});
+      btn.disabled=true;
+      if(ENDPOINTS[kind]){
+        try{const r=await fetch(ENDPOINTS[kind],{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+          if(!r.ok)throw 0;f.reset();say(kind==='waitlist'?'You are on the list. We will be in touch.':'Application sent. Thank you.')}
+        catch(_){say('Could not send. Please try again.',true)}
+        btn.disabled=false;return}
+      const lines=fields().filter(el=>el.value.trim()).map(el=>{
+        const lab=f.querySelector('label[for="'+el.id+'"]'),t=lab&&lab.childNodes[0]?lab.childNodes[0].textContent.trim():el.name;
+        return t+': '+el.value.trim()});
+      const subject=f.dataset.subject||'Message from kalantra.com';
+      location.href='mailto:'+TO+'?cc='+CC+'&subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      say('Your email app should open with the message ready. Press send there to finish.');btn.disabled=false});
+  });
 })();

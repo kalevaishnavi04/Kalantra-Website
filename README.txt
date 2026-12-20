@@ -36,3 +36,18 @@ v4.2: contact.html added (Dhanyasi Prem Sagar, Navneet Raj) with email and copy 
 v4.3: contact block (both emails, Email + Copy buttons) added at the bottom of the main page; header Contact button scrolls to it. contact.html is still included.
 
 v4.4: inquiry form (name, phone number, message) in the bottom contact block and on contact.html. Set FORM_ENDPOINT in script.js to receive messages directly; otherwise the visitor's email app opens with the message addressed to both contacts.
+
+v5: SEO release.
+- index.html: SEO title and description, canonical, Open Graph, Twitter Card, JSON-LD (Organization, WebSite, FAQPage), one H1, semantic sections.
+- New sections: About, AI Creative Capabilities, Who Is Kalantra For, Upcoming Plans, FAQ. Tantra section now has its heading.
+- Clean URLs: /contact/ and /insights/ (the old contact.html is replaced by contact/index.html).
+- robots.txt, sitemap.xml, favicons, 1200x630 social image, optimized WebP emblem (about 120 KB instead of 570 KB).
+- /insights/ is a noindex placeholder with the 5 blog categories until real articles exist.
+- docs/SEO-CHECKLIST.md lists the steps that need Google Search Console, Analytics and hosting access.
+- To run locally: python -m http.server 5500 inside this folder, then open http://localhost:5500
+
+v6: more company pages.
+- New pages: /about/, /use-cases/, /careers/, /privacy/, and a custom 404.html. Early access (waitlist) section added to the homepage.
+- Forms: contact, early access and careers all open the visitor's email app addressed to both contacts. To receive them directly instead, set FORM_ENDPOINT / ENDPOINTS in script.js.
+- The Privacy Policy is a plain draft. Please have it reviewed before launch.
+- Careers shows "no open positions" until you add real jobs. About has no story text or team photos yet because none were provided.
