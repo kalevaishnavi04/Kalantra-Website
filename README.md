@@ -8,7 +8,7 @@ Live site: [Kalantra – All-in-One AI Creative Intelligence Platform](https://k
 
 | URL | What it is |
 | --- | --- |
-| `/` | Home: logo entry, tagline, About, Capabilities, Who it is for, Tantra, FAQ, Early access, Contact |
+| `/` | Home: logo entry, tagline, About, Capabilities, Who it is for, Tantra reveal, FAQ, Early access, Contact |
 | `/about/` | About Kalantra, vision, planned capabilities, team |
 | `/use-cases/` | Who Kalantra is for, one section per audience |
 | `/careers/` | Careers and general application form |
@@ -54,7 +54,7 @@ To receive submissions directly instead, set a form service URL in `script.js`:
 
 ## Tantra section
 
-The command box on the home page shows placeholder lines until a real endpoint is set. To connect it, set `MAGIC_ENDPOINT` in `script.js` to a URL on your own server. It receives `POST {"command": "..."}` and returns `{"text": "..."}`. Keep API keys and provider details on that server, never in this repository.
+Tantra is introduced by a scroll-driven reveal: a glowing aperture opens, a light wave crosses the screen and the letters of TANTRA appear. It is built with a canvas in `script.js` (the Tantra block) and the `.tantra-*` styles in `style.css`. It is a visual introduction only. There is no command box or AI endpoint on the site yet.
 
 ## SEO
 
