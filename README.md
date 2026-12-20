@@ -2,7 +2,7 @@
 
 Website for **Kalantra**, an upcoming AI-powered creative intelligence platform for image, video, audio, voice and music creation, with an AI assistant called Tantra. Kalantra is coming soon.
 
-Live site: https://www.kalantra.com/
+Live site: [https://www.kalantra.com/](https://kalantra-website.onrender.com)
 
 ## Pages
 
