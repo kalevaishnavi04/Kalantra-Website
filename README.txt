@@ -55,3 +55,5 @@ v6: more company pages.
 v7: removed the Plans and Coming soon sections (and all links to them). Rewrote the page copy in a more descriptive voice. Wording is still careful: everything is described as planned, and no launch date is stated.
 
 v8: built on the founder's updated code. His scroll-driven TANTRA reveal (aperture, light wave, title letters), smoother scroll and blue/gold particles are kept exactly as he wrote them. On top: SEO head, About, Capabilities, Use cases, FAQ, Waitlist, Careers, Privacy, 404. The Vercel analytics line was removed (this site runs on Render).
+
+v9: redesign. Centred navigation, new hero with the single early access form, unified Platform section, 3D cards, scroll motion, Career page with resume upload and a small Node server (server/), Lens and Logic footer, Privacy Policy and Ask Tantra box removed. See README.md.

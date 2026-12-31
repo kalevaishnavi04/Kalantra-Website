@@ -1,0 +1,13 @@
+{
+  "name": "kalantra-website",
+  "version": "9.0.0",
+  "private": true,
+  "description": "Kalantra website, a Lens and Logic company",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

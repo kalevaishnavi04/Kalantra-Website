@@ -1,6 +1,6 @@
 # Kalantra
 
-Website for **Kalantra**, an upcoming AI-powered creative intelligence platform for image, video, audio, voice and music creation, with an AI assistant called Tantra. Kalantra is coming soon.
+Website for **Kalantra**, an upcoming AI-powered creative intelligence platform for image, video, audio, voice and music creation, with an AI assistant called Tantra. Kalantra is a Lens and Logic company. Kalantra is coming soon.
 
 Live site: [Kalantra – All-in-One AI Creative Intelligence Platform](https://kalantra-website.onrender.com/)
 
@@ -8,49 +8,51 @@ Live site: [Kalantra – All-in-One AI Creative Intelligence Platform](https://k
 
 | URL | What it is |
 | --- | --- |
-| `/` | Home: logo entry, tagline, About, Capabilities, Who it is for, Tantra reveal, FAQ, Early access, Contact |
-| `/about/` | About Kalantra, vision, planned capabilities, team |
-| `/use-cases/` | Who Kalantra is for, one section per audience |
-| `/careers/` | Careers and general application form |
+| `/` | Home: welcome and early access, Our Vision, Platform, Explore Studios, how it works, Creative Ecosystem, TANTRA animation, FAQ, Contact |
+| `/about/` | Our Vision and the team |
+| `/use-cases/` | Creative Ecosystem: who Kalantra is for |
+| `/careers/` | Career page and job application form with resume upload |
 | `/contact/` | Contact form and team contacts |
-| `/insights/` | Blog placeholder with 5 categories (set to `noindex` until articles exist) |
-| `/privacy/` | Privacy Policy (draft, please review before launch) |
+| `/capabilities/*/` | One page for each studio |
+| `/faq/`, `/insights/` | Questions and articles |
 | `/404.html` | Custom not-found page |
 
 ## Project structure
 
 ```
 index.html          Home page
-style.css           All styles (black and gold theme)
-script.js           Scroll animation, Tantra section, forms
-about/ use-cases/ careers/ contact/ insights/ privacy/   One index.html each (clean URLs)
-404.html            Not-found page
-assets/             Emblem (WebP), social preview image, logo
-robots.txt          Crawler rules
-sitemap.xml         Pages for Google
+style.css           All styles (black, gold and royal blue)
+script.js           Navigation, scroll motion, TANTRA animation, studio previews, forms
+careers.js          Job application form
+server/             Node server that serves the site and receives applications
+assets/             Emblem, social images, team photos
 docs/               SEO checklist and blog article template
 ```
 
-It is a plain static site. There is no build step and no dependencies.
+No build step and no dependencies.
 
 ## Run locally
 
-Open a terminal in this folder and run:
-
 ```
-python -m http.server 5500
+npm start        # http://localhost:5500, job applications work (Node 20 or newer)
+npm test         # server tests
 ```
 
-Then open `http://localhost:5500` in a browser. Use a local server rather than double-clicking `index.html`, because the sub-pages need it.
+`python -m http.server 5500` still serves the pages, but it cannot receive job applications.
 
 ## Forms
 
-The contact, early access and careers forms open the visitor's email app with the message addressed to the team. Nothing is sent until the visitor presses send.
+**Job applications** are sent to `server/server.js`. See [`server/README.md`](server/README.md) to make this work on the live site.
 
-To receive submissions directly instead, set a form service URL in `script.js`:
+**Contact and early access** open the visitor's email app with the message addressed to the team. To receive them directly, set `FORM_ENDPOINT` (contact) and `ENDPOINTS` (early access) in `script.js`.
 
-- `ENDPOINTS` (early access and careers forms)
-- `FORM_ENDPOINT` (contact form)
+## Waiting on the team
+
+- The company address is written directly into each page's footer (`.footer-address`).
+- Official social media URLs: LinkedIn is set. Add Instagram, X and YouTube in `COMPANY` at the top of `script.js`; until then those buttons say the link has not been added. Icons: Font Awesome Free (CC BY 4.0).
+- Videos and images. The TANTRA section has a commented media slot in `index.html`.
+- HR system endpoint and credentials.
+- The Privacy Policy was removed on the team's instruction. Decide on a privacy notice before collecting applications on the live site.
 
 ## Tantra section
 
@@ -64,10 +66,9 @@ Steps that need outside access, such as Google Search Console and Analytics, are
 
 ## Before launch
 
-- Review the Privacy Policy.
-- Replace placeholder content as real information is ready (team photos, story, open positions).
+- Fill in the items under "Waiting on the team".
 - Verify the site in Google Search Console and submit `sitemap.xml`.
-- Set a launch date in the FAQ and in the FAQ structured data only once it is announced.
+- Set a launch date in the FAQ and FAQ structured data only once it is announced.
 
 ## Contact
 

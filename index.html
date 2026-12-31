@@ -54,70 +54,94 @@
 
   <!-- Structured data: Organization, WebSite, FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.kalantra.com/#organization",
+      "name": "Kalantra",
+      "url": "https://www.kalantra.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.kalantra.com/assets/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://www.kalantra.com/assets/og-image.jpg",
+      "description": "Kalantra is an upcoming AI-powered creative intelligence platform for image, video, audio, voice and music creation, with an AI assistant for intelligent creative workflows.",
+      "parentOrganization": {
         "@type": "Organization",
-        "@id": "https://www.kalantra.com/#organization",
-        "name": "Kalantra",
-        "url": "https://www.kalantra.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.kalantra.com/assets/logo-512.png",
-          "width": 512,
-          "height": 512
-        },
-        "image": "https://www.kalantra.com/assets/og-image.jpg",
-        "description": "Kalantra is an upcoming AI-powered creative intelligence platform for image, video, audio, voice and music creation, with an AI assistant for intelligent creative workflows."
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://www.kalantra.com/#website",
-        "url": "https://www.kalantra.com/",
-        "name": "Kalantra",
-        "description": "Kalantra is an upcoming all-in-one AI creative intelligence platform. Coming soon.",
-        "inLanguage": "en",
-        "publisher": { "@id": "https://www.kalantra.com/#organization" }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.kalantra.com/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is Kalantra?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Kalantra is an upcoming AI-powered creative intelligence platform, designed as one studio for AI image generation and editing, AI video generation and editing, AI voice and music generation, and audio processing, all guided by an intelligent AI assistant." }
-          },
-          {
-            "@type": "Question",
-            "name": "What is Tantra AI?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Tantra is the AI assistant of Kalantra, the intelligence meant to connect the whole studio. It is planned to power intelligent creative workflows across the platform." }
-          },
-          {
-            "@type": "Question",
-            "name": "What can I create with Kalantra?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Kalantra is planned to support images, videos, voiceovers, music, sound effects and speech-to-text transcripts, along with intelligent workflows that connect them into one creative process." }
-          },
-          {
-            "@type": "Question",
-            "name": "Who can use Kalantra?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Kalantra is being designed for content creators, filmmakers, designers, startups, businesses and creative professionals: anyone who wants to turn an idea into finished work." }
-          },
-          {
-            "@type": "Question",
-            "name": "When will Kalantra launch?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Kalantra is coming soon. A launch date has not been announced yet." }
-          },
-          {
-            "@type": "Question",
-            "name": "Will Kalantra support image, video, and audio editing?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Image editing, video editing and audio processing are all part of the planned Kalantra creative studio. These are planned capabilities and are coming soon." }
-          }
-        ]
+        "name": "Lens and Logic"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.kalantra.com/#website",
+      "url": "https://www.kalantra.com/",
+      "name": "Kalantra",
+      "description": "Kalantra is an upcoming all-in-one AI creative intelligence platform. Currently in development.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.kalantra.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.kalantra.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Kalantra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kalantra is an upcoming AI-powered creative intelligence platform, designed as one studio for image generation and editing, video generation and editing, voice and music generation, and audio processing, guided by an intelligent assistant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Tantra AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tantra is the AI assistant of Kalantra, the intelligence meant to connect the whole studio. It is planned to power creative workflows across the platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I create with Kalantra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kalantra is planned to support images, videos, voiceovers, music, sound effects and speech-to-text transcripts, with workflows that connect them into one creative process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can use Kalantra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kalantra is being designed for content creators, filmmakers, designers, startups, businesses and creative professionals: anyone who wants to turn an idea into finished work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will Kalantra launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A launch date has not been announced yet. Join the early access list at the top of the home page and you will hear from us when there is news."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Kalantra support image, video, and audio editing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Image editing, video editing and audio processing are all part of the planned Kalantra creative studio."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -125,200 +149,196 @@
   <div class="noise"></div>
   <div class="progress" aria-hidden="true"><i></i></div>
 
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Kalantra home"><img src="assets/kalantra-emblem-sm.webp" alt="" width="46" height="51"><span class="brand-word">KALANTRA</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="about/">About</a>
-      <a href="#capabilities">Capabilities</a>
-      <a href="use-cases/">Use cases</a>
-      <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
+    <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+      <a href="#top" data-nav="home" aria-current="page">Home</a>
+      <a href="about/" data-nav="vision">Our Vision</a>
+      <a href="#capabilities" data-nav="platform">Platform</a>
+      <a href="use-cases/" data-nav="ecosystem">Creative Ecosystem</a>
+      <a href="careers/" data-nav="career">Career</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+      <a class="nav-menu-cta" href="#waitlist" data-join>Get early access <span class="arr" aria-hidden="true">→</span></a>
     </nav>
+    <a class="button button-gold nav-cta" href="#waitlist" data-join>Get early access <span class="arr" aria-hidden="true">→</span></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
   </header>
 
-  <main>
-    <!-- Entry: logo + brand name. Scrolling zooms the logo out and the tagline in. -->
-    <section class="stage" id="top" aria-label="Kalantra introduction">
-      <div class="stage-sticky">
-        <div class="hero-glow" id="heroGlow"></div>
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-
-        <div class="logo-lock" id="logoLock">
-          <img class="logo-emblem" src="assets/kalantra-emblem.webp" width="560" height="619" alt="Kalantra emblem: interlocking gold triangles and circles" fetchpriority="high" decoding="async">
-          <h1 class="logo-h1"><span class="logo-word">KALANTRA</span><span class="logo-sub">SUPREME SUPERINTELLIGENCE</span></h1>
+  <main id="main">
+    <!-- Hero: welcome, then the single early access form directly below it -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-glow" id="heroGlow"></div>
+      <div class="orbit orbit-one" aria-hidden="true"></div>
+      <div class="orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-inner" id="heroInner">
+        <img class="hero-emblem" src="assets/kalantra-emblem.webp" width="560" height="619" alt="Kalantra emblem: interlocking gold triangles and circles" fetchpriority="high" decoding="async">
+        <p class="eyebrow">Supreme Superintelligence</p>
+        <h1 class="hero-title" id="hero-title">Welcome to <span class="gold-text">Kalantra.</span></h1>
+        <p class="hero-tagline">Beyond Intelligence. Beyond Imagination.</p>
+        <p class="hero-lead">A creative intelligence platform in the making, where image, video, audio, voice and music are planned to share one workspace, guided by our assistant, Tantra.</p>
+        <div class="join" id="waitlist">
+          <form class="waitlist-form mailform" id="waitlistForm" data-kind="waitlist" data-subject="Kalantra early access request" action="mailto:dhanyasipremsagar@gmail.com?cc=navneetrajraghuvanshi@gmail.com" method="post" enctype="text/plain" novalidate>
+            <label class="sr" for="wlEmail">Email address for early access</label>
+            <input id="wlEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+            <input class="hp" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="button button-gold" type="submit">Get early access <span class="arr" aria-hidden="true">→</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="fine">Early access list. We only use your email to tell you about Kalantra.</p>
         </div>
-
-        <div class="tagline-wrap" id="tagline">
-          <div class="tagline-stack"><p class="tagline"><span class="gold-text tagline-top">Welcome to Kalantra.</span><span class="tagline-sub">Beyond Intelligence. Beyond Imagination.</span></p><a class="button button-gold hero-cta" href="#waitlist">Join early access <span>↗</span></a></div>
-        </div>
-
-        <div class="scroll-cue" id="scrollCue"><i></i> SCROLL</div>
       </div>
     </section>
 
-    <!-- About -->
+    <!-- Our Vision -->
     <section class="sec" id="about" aria-labelledby="about-title">
-      <div class="sec-inner zoomin">
+      <div class="sec-inner">
         <div class="about-grid">
-          <div>
-            <p class="eyebrow">ABOUT KALANTRA</p>
-            <h2 class="sec-title" id="about-title">A new kind of <span class="gold-text">creative intelligence.</span></h2>
+          <div data-anim="left">
+            <p class="eyebrow">Our Vision</p>
+            <h2 class="sec-title" id="about-title">One idea, carried through <span class="gold-text">every medium.</span></h2>
           </div>
-          <div class="about-copy">
-            <p>Kalantra is an upcoming AI-powered creative intelligence platform, imagined as a single studio where a spark of an idea can unfold into images, films, voices and music. Rather than moving between scattered tools, creators work across every medium in one connected space, guided by an intelligent assistant that understands what they are trying to make.</p>
-            <p>Our vision is creative tools that understand intent: tools that listen, interpret and respond to the way you imagine. Whether you shape content, films, designs or products, Kalantra aims to be the all-in-one AI platform that lets you create more and manage less. It is coming soon.</p>
-            <p><a class="text-link" href="about/">More about Kalantra →</a></p>
+          <div class="about-copy" data-anim="right">
+            <p>Kalantra is an upcoming creative intelligence platform, built around a single studio where a thought can grow into pictures, film, voice and music.</p>
+            <p>It is being shaped for people who make things: creators, filmmakers, designers, startups, businesses and creative professionals.</p>
           </div>
         </div>
+        <div class="cards cards-3">
+          <div class="card card-link" data-anim="up" style="--d:0s"><p class="eyebrow">The problem</p><h3><a class="card-hit" href="#detail-problem" data-detail="detail-problem" aria-haspopup="dialog">Creative work is scattered</a></h3><p>An image comes from one tool, the edit from another, the voiceover from a third. Every handoff means exporting, importing and learning one more interface.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></div>
+          <div class="card card-link" data-anim="up" style="--d:.1s"><p class="eyebrow">The vision</p><h3><a class="card-hit" href="#detail-vision" data-detail="detail-vision" aria-haspopup="dialog">Tools that understand intent</a></h3><p>Software that listens to the way you describe an idea and helps you shape it, so more of your time goes into the work and less into managing it.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></div>
+          <div class="card card-link" data-anim="up" style="--d:.2s"><p class="eyebrow">The difference</p><h3><a class="card-hit" href="#detail-difference" data-detail="detail-difference" aria-haspopup="dialog">Connected from the start</a></h3><p>Image, video and sound are planned as parts of one environment, with Tantra, our assistant, guiding a project from one stage to the next.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></div>
+        </div>
+        <div class="flow" data-anim="zoom">
+          <p>How workflows are planned to connect: one brief can grow into a finished set of pieces without leaving the workspace.</p>
+          <ol><li>Your idea</li><li>Key visuals</li><li>Video</li><li>Voice and music</li><li>Transcript</li></ol>
+        </div>
+        <p class="actions" data-anim="up"><a class="button button-gold" href="about/">Read our vision <span class="arr" aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
-    <!-- Capabilities -->
+    <!-- Platform: one unified capabilities section -->
     <section class="sec" id="capabilities" aria-labelledby="cap-title">
-      <div class="sec-inner zoomin">
-        <p class="eyebrow">AI CREATIVE CAPABILITIES</p>
-        <h2 class="sec-title" id="cap-title">One platform. <span class="gold-text">Every creative medium.</span></h2>
-        <p class="sec-lead">The planned capabilities of the Kalantra AI creative studio.</p>
-        <div class="cap-rule" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-
-        <div class="caps">
-          <article class="cap">
-            <svg class="cap-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="7" width="38" height="30" rx="3"/><circle cx="16" cy="18" r="3.2"/><path d="M5 33l11-9 8 7 7-8 12 11"/></svg>
-            <h3><a class="cap-link" href="capabilities/image-studio/">AI Image Studio</a></h3>
-            <div>
-              <p>Planned AI image generation and editing. Describe an idea and watch it take visual form, then refine it with intelligent editing until it feels exactly right.</p>
-              <ul class="chips"><li><a href="capabilities/image-studio/#ai-image-generation">AI image generation</a></li><li><a href="capabilities/image-studio/#image-editing">Image editing</a></li></ul>
-            </div>
-          </article>
-          <article class="cap">
-            <svg class="cap-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="9" width="40" height="30" rx="3"/><path d="M20 17l11 7-11 7z"/></svg>
-            <h3><a class="cap-link" href="capabilities/video-studio/">AI Video Studio</a></h3>
-            <div>
-              <p>Planned AI video generation and editing for the stories you want to move, from short, attention-grabbing content to the sequences of a film workflow.</p>
-              <ul class="chips"><li><a href="capabilities/video-studio/#ai-video-generation">AI video generation</a></li><li><a href="capabilities/video-studio/#ai-video-editing">AI video editing</a></li></ul>
-            </div>
-          </article>
-          <article class="cap">
-            <svg class="cap-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24v0M12 18v12M18 10v28M24 15v18M30 6v36M36 17v14M42 22v4"/></svg>
-            <h3><a class="cap-link" href="capabilities/audio-studio/">AI Audio Studio</a></h3>
-            <div>
-              <p>Planned AI audio processing and sound effects to shape how your work sounds, plus speech-to-text that turns spoken words into clear, written text.</p>
-              <ul class="chips"><li><a href="capabilities/audio-studio/#ai-audio-processing">AI audio processing</a></li><li><a href="capabilities/audio-studio/#sound-effects">Sound effects</a></li><li><a href="capabilities/audio-studio/#speech-to-text">Speech-to-text</a></li></ul>
-            </div>
-          </article>
-          <article class="cap">
-            <svg class="cap-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="5" width="14" height="22" rx="7"/><path d="M11 22a13 13 0 0 0 26 0M24 35v8M17 43h14"/></svg>
-            <h3><a class="cap-link" href="capabilities/voice-and-music/">AI Voice and Music</a></h3>
-            <div>
-              <p>A planned AI voice generator and AI music generation, so your stories can speak in a voice of their own and carry a soundtrack made to fit them.</p>
-              <ul class="chips"><li><a href="capabilities/voice-and-music/#ai-voice-generator">AI voice generator</a></li><li><a href="capabilities/voice-and-music/#ai-music-generation">AI music generation</a></li></ul>
-            </div>
-          </article>
-          <article class="cap">
-            <svg class="cap-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l4.5 14.5L43 24l-14.5 5.5L24 44l-4.5-14.5L5 24l14.5-5.5z"/><circle cx="24" cy="24" r="3"/></svg>
-            <h3><a class="cap-link" href="#tantra-ai">AI Assistant (Tantra)</a></h3>
-            <div>
-              <p>Tantra is the Kalantra AI assistant, planned as the mind behind the studio: a guide that connects every tool and shapes intelligent creative workflows from the first idea to the finished piece.</p>
-              <ul class="chips"><li><a href="#tantra-ai">AI assistant</a></li><li><a href="#tantra-ai">Intelligent creative workflows</a></li></ul>
-            </div>
-          </article>
+      <div class="sec-inner">
+        <div data-anim="up">
+          <p class="eyebrow">The Kalantra Platform</p>
+          <h2 class="sec-title" id="cap-title">A unified <span class="gold-text">creative environment.</span></h2>
+          <p class="sec-lead">Kalantra is being designed as one place to imagine, make and refine. These are its planned capabilities, working as a whole.</p>
         </div>
-        <p class="sec-note">Tap a studio or a feature to read more. Together, these tools are planned to form one professional creative studio.</p>
+        <ul class="cards cards-3">
+          <li class="card card-link" data-anim="left" style="--d:0s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="4"/><path d="M3 12h26M12 12v15"/></svg></span><h3><a class="card-hit" href="#detail-workspace" data-detail="detail-workspace" aria-haspopup="dialog">One connected workspace</a></h3><p>Visual, motion and sound work are planned to live in one space, so a project never has to travel between unrelated apps.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="up" style="--d:0.1s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></svg></span><h3><a class="card-hit" href="#detail-intent" data-detail="detail-intent" aria-haspopup="dialog">Direction from intent</a></h3><p>Describe what you imagine in your own words. Tantra is planned to turn it into clear creative direction.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="right" style="--d:0.2s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="11" cy="11" r="7"/><rect x="14" y="14" width="14" height="14" rx="3"/></svg></span><h3><a class="card-hit" href="#detail-belongs" data-detail="detail-belongs" aria-haspopup="dialog">Work that belongs together</a></h3><p>One idea can become images, video, voiceover, music and sound effects that share a single brief.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="left" style="--d:0s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 9h22M5 23h22"/><circle cx="12" cy="9" r="3.2"/><circle cx="21" cy="23" r="3.2"/></svg></span><h3><a class="card-hit" href="#detail-refine-built" data-detail="detail-refine-built" aria-haspopup="dialog">Refinement built in</a></h3><p>Image editing, video editing and audio processing sit beside creation, so improving a piece is part of making it.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="up" style="--d:0.1s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 7h24v15H14l-7 6v-6H4z"/><path d="M10 13h12M10 17h7"/></svg></span><h3><a class="card-hit" href="#detail-words" data-detail="detail-words" aria-haspopup="dialog">Words and sound</a></h3><p>Speech-to-text is planned to turn what is spoken into written text you can keep working with.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="right" style="--d:0.2s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="6" cy="8" r="3"/><circle cx="26" cy="16" r="3"/><circle cx="8" cy="26" r="3"/><path d="M9 8c9 0 6 8 14 8M23 17c-7 1-6 9-12 9"/></svg></span><h3><a class="card-hit" href="#detail-guided" data-detail="detail-guided" aria-haspopup="dialog">Guided workflows</a></h3><p>Creative workflows are planned to carry a project from the first spark to the finished piece.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+        </ul>
+        <p class="actions" data-anim="up"><a class="button button-gold" href="#studios">Explore the studios <span class="arr" aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
-    <!-- Studios: tabbed explorer -->
+    <!-- Explore Studios -->
     <section class="sec" id="studios" aria-labelledby="studios-title">
-      <div class="sec-inner zoomin">
-        <p class="eyebrow">EXPLORE THE STUDIOS</p>
-        <h2 class="sec-title" id="studios-title">See the idea <span class="gold-text">take shape.</span></h2>
-        <p class="sec-lead">Pick a studio to see how Kalantra is planned to feel. These are illustrations of the planned experience.</p>
+      <div class="sec-inner">
+        <div data-anim="up">
+          <p class="eyebrow">Explore Studios</p>
+          <h2 class="sec-title" id="studios-title">Four studios, <span class="gold-text">one shared canvas.</span></h2>
+          <p class="sec-lead">Each studio is planned as a focused view of the same platform. Open one to read what it is meant to do.</p>
+        </div>
+        <ul class="cards cards-4">
+          <li class="card" data-anim="up" style="--d:0s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="4"/><circle cx="11" cy="13" r="2.4"/><path d="M3 24l8-7 6 5 5-6 7 7"/></svg></span><h3>Image</h3><p>Start from a few words, then edit the picture until it matches what you had in mind.</p><ul class="chips"><li><a href="capabilities/image-studio/#ai-image-generation">Generation</a></li><li><a href="capabilities/image-studio/#image-editing">Editing</a></li></ul><a class="copy" href="capabilities/image-studio/" aria-label="Open studio: Image">Open studio <span class="arr" aria-hidden="true">→</span></a></li>
+          <li class="card" data-anim="up" style="--d:0.12s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" rx="4"/><path d="M13 11.5l8 4.5-8 4.5z"/></svg></span><h3>Video</h3><p>Move from a scene or script to footage, for short pieces and film workflows alike.</p><ul class="chips"><li><a href="capabilities/video-studio/#ai-video-generation">Generation</a></li><li><a href="capabilities/video-studio/#ai-video-editing">Editing</a></li></ul><a class="copy" href="capabilities/video-studio/" aria-label="Open studio: Video">Open studio <span class="arr" aria-hidden="true">→</span></a></li>
+          <li class="card" data-anim="up" style="--d:0.24s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 16v0M8 12v8M12 6v20M16 10v12M20 4v24M24 11v10M28 15v2"/></svg></span><h3>Audio</h3><p>Shape how your work sounds, add effects and turn speech into text.</p><ul class="chips"><li><a href="capabilities/audio-studio/#ai-audio-processing">Processing</a></li><li><a href="capabilities/audio-studio/#sound-effects">Effects</a></li><li><a href="capabilities/audio-studio/#speech-to-text">Speech-to-text</a></li></ul><a class="copy" href="capabilities/audio-studio/" aria-label="Open studio: Audio">Open studio <span class="arr" aria-hidden="true">→</span></a></li>
+          <li class="card" data-anim="up" style="--d:0.36s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="11" y="3" width="10" height="17" rx="5"/><path d="M6 15a10 10 0 0 0 20 0M16 25v4M11 29h10"/></svg></span><h3>Voice and Music</h3><p>Give a story its own voice and a soundtrack made to fit it.</p><ul class="chips"><li><a href="capabilities/voice-and-music/#ai-voice-generator">Voice</a></li><li><a href="capabilities/voice-and-music/#ai-music-generation">Music</a></li></ul><a class="copy" href="capabilities/voice-and-music/" aria-label="Open studio: Voice and Music">Open studio <span class="arr" aria-hidden="true">→</span></a></li>
+        </ul>
+        <div data-anim="zoom">
+          <h3 class="sub-title">Preview the experience</h3>
+          <p class="sec-note" style="margin-top:8px">Illustrations of how the studios are planned to feel. They are not working tools yet.</p>
         <div class="tabs" role="tablist" aria-label="Kalantra studios"><button class="tab" role="tab" id="tab-image" aria-selected="true" aria-controls="panel-image" tabindex="0" type="button">Image</button><button class="tab" role="tab" id="tab-video" aria-selected="false" aria-controls="panel-video" tabindex="-1" type="button">Video</button><button class="tab" role="tab" id="tab-audio" aria-selected="false" aria-controls="panel-audio" tabindex="-1" type="button">Audio</button><button class="tab" role="tab" id="tab-voice" aria-selected="false" aria-controls="panel-voice" tabindex="-1" type="button">Voice and Music</button></div>
         <div class="panels">
           <div class="panel" role="tabpanel" id="panel-image" aria-labelledby="tab-image">
             <div class="panel-text">
               <h3>Describe it. See it.</h3>
               <p>Planned AI image generation and editing. Start with a few words and refine the picture until it feels exactly right.</p>
-              <p><a class="button button-gold" href="capabilities/image-studio/">Open AI Image Studio <span>↗</span></a></p>
             </div>
             <div class="prompt-demo" data-kind="image" data-result="Image preview" data-prompts='["A lighthouse at dawn, soft gold light, cinematic", "A quiet city street after rain, neon reflections"]'>
               <div class="pd-bar"><span class="pd-dot"></span> Illustration of the planned experience</div>
               <div class="pd-input"><span class="pd-text"></span><i class="pd-caret"></i></div>
               <div class="pd-result"><div class="pd-orb"></div><div class="pd-bars"></div><span class="pd-label"></span></div>
-              <p class="pd-note">An illustration, not a working tool. Kalantra is coming soon.</p>
+              <p class="pd-note">An illustration, not a working tool.</p>
             </div>
           </div>
           <div class="panel" role="tabpanel" id="panel-video" aria-labelledby="tab-video" hidden>
             <div class="panel-text">
               <h3>Stories that move.</h3>
               <p>Planned AI video generation and editing, from short attention-grabbing content to the sequences of a film workflow.</p>
-              <p><a class="button button-gold" href="capabilities/video-studio/">Open AI Video Studio <span>↗</span></a></p>
             </div>
             <div class="prompt-demo" data-kind="video" data-result="Video preview" data-prompts='["Slow camera push through a misty forest at sunrise", "A paper boat drifting down a rainy street"]'>
               <div class="pd-bar"><span class="pd-dot"></span> Illustration of the planned experience</div>
               <div class="pd-input"><span class="pd-text"></span><i class="pd-caret"></i></div>
               <div class="pd-result"><div class="pd-orb"></div><div class="pd-bars"></div><span class="pd-label"></span></div>
-              <p class="pd-note">An illustration, not a working tool. Kalantra is coming soon.</p>
+              <p class="pd-note">An illustration, not a working tool.</p>
             </div>
           </div>
           <div class="panel" role="tabpanel" id="panel-audio" aria-labelledby="tab-audio" hidden>
             <div class="panel-text">
               <h3>Shape how it sounds.</h3>
               <p>Planned AI audio processing, sound effects and speech-to-text, so your work sounds the way you imagined.</p>
-              <p><a class="button button-gold" href="capabilities/audio-studio/">Open AI Audio Studio <span>↗</span></a></p>
             </div>
             <div class="prompt-demo" data-kind="audio" data-result="Sound preview" data-prompts='["Warm rain on a tin roof with distant thunder", "Footsteps on gravel, then a heavy wooden door"]'>
               <div class="pd-bar"><span class="pd-dot"></span> Illustration of the planned experience</div>
               <div class="pd-input"><span class="pd-text"></span><i class="pd-caret"></i></div>
               <div class="pd-result"><div class="pd-orb"></div><div class="pd-bars"></div><span class="pd-label"></span></div>
-              <p class="pd-note">An illustration, not a working tool. Kalantra is coming soon.</p>
+              <p class="pd-note">An illustration, not a working tool.</p>
             </div>
           </div>
           <div class="panel" role="tabpanel" id="panel-voice" aria-labelledby="tab-voice" hidden>
             <div class="panel-text">
               <h3>Give it a voice.</h3>
               <p>A planned AI voice generator and AI music generation, so your story can speak and carry a soundtrack made to fit.</p>
-              <p><a class="button button-gold" href="capabilities/voice-and-music/">Open AI Voice and Music <span>↗</span></a></p>
             </div>
             <div class="prompt-demo" data-kind="audio" data-result="Voice and music preview" data-prompts='["A calm narrator, then a gentle piano that builds", "A warm voice reading the opening of a story"]'>
               <div class="pd-bar"><span class="pd-dot"></span> Illustration of the planned experience</div>
               <div class="pd-input"><span class="pd-text"></span><i class="pd-caret"></i></div>
               <div class="pd-result"><div class="pd-orb"></div><div class="pd-bars"></div><span class="pd-label"></span></div>
-              <p class="pd-note">An illustration, not a working tool. Kalantra is coming soon.</p>
+              <p class="pd-note">An illustration, not a working tool.</p>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>
 
     <!-- How it works (planned) -->
     <section class="sec" id="how" aria-labelledby="how-title">
-      <div class="sec-inner zoomin">
-        <p class="eyebrow">HOW IT IS PLANNED TO WORK</p>
-        <h2 class="sec-title" id="how-title">From a spark <span class="gold-text">to the finished piece.</span></h2>
-        <ul class="who">
-          <li><h3>Describe</h3><p>Tell Tantra what you imagine, in your own words. A sentence, a mood or a full brief is enough to begin.</p></li>
-          <li><h3>Create</h3><p>Planned studios for image, video, audio, voice and music help turn the idea into real work, all in one place.</p></li>
-          <li><h3>Refine</h3><p>Shape the result with intelligent editing until it feels right, then carry it across every medium.</p></li>
-        </ul>
+      <div class="sec-inner">
+        <div data-anim="up">
+          <p class="eyebrow">How it is planned to work</p>
+          <h2 class="sec-title" id="how-title">From a spark <span class="gold-text">to the finished piece.</span></h2>
+        </div>
+        <ol class="cards cards-3">
+          <li class="card card-link" data-anim="left"><span class="step">01</span><h3><a class="card-hit" href="#detail-describe" data-detail="detail-describe" aria-haspopup="dialog">Describe</a></h3><p>Tell Tantra what you imagine. A sentence, a mood or a full brief is enough to begin.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="zoom" style="--d:.12s"><span class="step">02</span><h3><a class="card-hit" href="#detail-create" data-detail="detail-create" aria-haspopup="dialog">Create</a></h3><p>The studios help turn the idea into pictures, motion and sound, all in one place.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="right" style="--d:.24s"><span class="step">03</span><h3><a class="card-hit" href="#detail-refine" data-detail="detail-refine" aria-haspopup="dialog">Refine</a></h3><p>Edit until it feels right, then carry the result across the other media.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+        </ol>
       </div>
     </section>
 
-    <!-- Audience -->
+    <!-- Creative Ecosystem -->
     <section class="sec" id="audience" aria-labelledby="aud-title">
-      <div class="sec-inner zoomin">
-        <p class="eyebrow">WHO IS KALANTRA FOR?</p>
-        <h2 class="sec-title" id="aud-title">Built for people <span class="gold-text">who create.</span></h2>
-        <ul class="who">
-          <li><h3>Content creators</h3><p>Shape images, video and audio for your channels in one place, and give every idea the voice, music and visuals it deserves.</p></li>
-          <li><h3>Filmmakers</h3><p>Bring AI into the film and video workflow, from the very first frame to the final sound.</p></li>
-          <li><h3>Designers</h3><p>Explore bold visual ideas freely, then refine them with intelligent editing.</p></li>
-          <li><h3>Startups</h3><p>Create brand and marketing content without stitching together a dozen different tools.</p></li>
-          <li><h3>Businesses</h3><p>Produce polished creative content for products, campaigns and teams.</p></li>
-          <li><h3>Creative professionals</h3><p>One studio for image, video, audio, voice and music, built for people who work across every medium.</p></li>
+      <div class="sec-inner">
+        <div data-anim="up">
+          <p class="eyebrow">Creative Ecosystem</p>
+          <h2 class="sec-title" id="aud-title">Built for people <span class="gold-text">who create.</span></h2>
+        </div>
+        <ul class="cards cards-3">
+          <li class="card card-link" data-anim="left" style="--d:0.0s"><h3><a class="card-hit" href="#detail-content-creators" data-detail="detail-content-creators" aria-haspopup="dialog">Content creators</a></h3><p>Images, video and audio for your channels, shaped in one place.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="up" style="--d:0.1s"><h3><a class="card-hit" href="#detail-filmmakers" data-detail="detail-filmmakers" aria-haspopup="dialog">Filmmakers</a></h3><p>A film and video workflow that runs from the first frame to the final sound.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="right" style="--d:0.2s"><h3><a class="card-hit" href="#detail-designers" data-detail="detail-designers" aria-haspopup="dialog">Designers</a></h3><p>Room to explore bold visual ideas, then refine them with precise editing.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="left" style="--d:0.0s"><h3><a class="card-hit" href="#detail-startups" data-detail="detail-startups" aria-haspopup="dialog">Startups</a></h3><p>Brand and marketing content without stitching a dozen tools together.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="up" style="--d:0.1s"><h3><a class="card-hit" href="#detail-businesses" data-detail="detail-businesses" aria-haspopup="dialog">Businesses</a></h3><p>Polished creative work for products, campaigns and teams.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="right" style="--d:0.2s"><h3><a class="card-hit" href="#detail-creative-professionals" data-detail="detail-creative-professionals" aria-haspopup="dialog">Creative professionals</a></h3><p>Image, video, audio, voice and music for people who work across all of them.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
         </ul>
-        <p class="sec-note"><a class="text-link" href="use-cases/">See use cases for each audience →</a></p>
+        <p class="actions" data-anim="up"><a class="button button-gold" href="use-cases/">See the full ecosystem <span class="arr" aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
@@ -341,83 +361,59 @@
       </div>
     </section>
 
-    <!-- About Tantra (follows the TANTRA reveal) -->
+    <!-- About Tantra (follows the TANTRA animation) -->
     <section class="sec" id="tantra-ai" aria-labelledby="tantra-ai-title">
-      <div class="sec-inner zoomin">
-        <p class="eyebrow">ABOUT TANTRA</p>
-        <h2 class="sec-title" id="tantra-ai-title">The mind behind <span class="gold-text">the studio.</span></h2>
-        <p class="sec-lead">Tantra is the Kalantra AI assistant. It is planned as the one place where an idea starts and where every Kalantra tool is guided from, so you describe what you imagine and Tantra helps shape it into something real.</p>
-        <ul class="who">
-          <li><h3>Understands intent</h3><p>Planned to listen to the way you describe an idea, in your own words, and turn it into clear creative direction.</p></li>
-          <li><h3>Connects every tool</h3><p>Planned to move between image, video, audio, voice and music, so one idea can travel across every medium.</p></li>
-          <li><h3>Guides the workflow</h3><p>Planned to support intelligent creative workflows from the first spark to the finished piece.</p></li>
-        </ul>
-        <div class="ask" id="ask">
-          <div class="pd-bar"><span class="pd-dot"></span> Ask Tantra · illustration of the planned experience</div>
-          <div class="ask-chips" role="group" aria-label="Sample questions">
-            <button type="button" data-a="Tantra is planned to understand your idea, guide you across image, video, audio, voice and music, and help you refine the result until it feels right.">What can Tantra do?</button>
-            <button type="button" data-a="Tell me what you want to make. A mood, a story or a rough sketch is enough. I would suggest a direction, and the studio to begin in.">Help me start a project</button>
-            <button type="button" data-a="Music generation is planned in the Voice and Music studio. Describe the feeling you want, and Tantra would help shape it with you.">Can it make music?</button>
-          </div>
-          <form class="ask-form" id="askForm" autocomplete="off">
-            <label class="sr" for="askInput">Ask Tantra a question</label>
-            <input id="askInput" type="text" maxlength="160" placeholder="Or type your own question…">
-            <button class="button button-gold" type="submit">Ask <span>↗</span></button>
-          </form>
-          <div class="ask-out" id="askOut" aria-live="polite"><span class="ask-text">Pick a question above.</span></div>
-          <div class="ask-tools"><button class="copy" type="button" id="askListen" hidden>Listen</button><span class="ask-hint" id="askHint" hidden>Uses your browser's voice, not a Kalantra voice.</span></div>
+      <div class="sec-inner">
+        <div data-anim="zoom">
+          <p class="eyebrow">About Tantra</p>
+          <h2 class="sec-title" id="tantra-ai-title">The mind behind <span class="gold-text">the studio.</span></h2>
+          <p class="sec-lead">Tantra is the Kalantra assistant, planned as the place where an idea starts and from where every tool is guided. It is still under development.</p>
         </div>
-        <p class="sec-note">Tantra is under development. Join early access to hear when there is news.</p>
-        <p style="margin-top:28px"><a class="button button-gold" href="#waitlist">Join early access <span>↗</span></a></p>
+        <ul class="cards cards-3">
+          <li class="card card-link" data-anim="zoom" style="--d:0s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></svg></span><h3><a class="card-hit" href="#detail-tantra-intent" data-detail="detail-tantra-intent" aria-haspopup="dialog">Understands intent</a></h3><p>Planned to listen to the way you describe an idea and turn it into clear creative direction.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="zoom" style="--d:0.12s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="6" cy="8" r="3"/><circle cx="26" cy="16" r="3"/><circle cx="8" cy="26" r="3"/><path d="M9 8c9 0 6 8 14 8M23 17c-7 1-6 9-12 9"/></svg></span><h3><a class="card-hit" href="#detail-tantra-connect" data-detail="detail-tantra-connect" aria-haspopup="dialog">Connects every tool</a></h3><p>Planned to move between image, video, audio, voice and music, so one idea can travel across every medium.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+          <li class="card card-link" data-anim="zoom" style="--d:0.24s"><span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 9h22M5 23h22"/><circle cx="12" cy="9" r="3.2"/><circle cx="21" cy="23" r="3.2"/></svg></span><h3><a class="card-hit" href="#detail-tantra-guide" data-detail="detail-tantra-guide" aria-haspopup="dialog">Guides the workflow</a></h3><p>Planned to support a project from the first spark to the finished piece, one step at a time.</p><span class="card-more" aria-hidden="true">Learn more <span class="arr">→</span></span></li>
+        </ul>
+        <!-- MEDIA SLOT: when the team's video is ready, put the files in assets/media/ and uncomment.
+        <figure class="media-slot" data-anim="zoom">
+          <video controls playsinline preload="metadata" poster="assets/media/tantra-poster.jpg">
+            <source src="assets/media/tantra.mp4" type="video/mp4">
+          </video>
+        </figure>
+        -->
       </div>
     </section>
-
 
     <!-- FAQ -->
     <section class="sec" id="faq" aria-labelledby="faq-title">
-      <div class="sec-inner sec-narrow zoomin">
-        <p class="eyebrow">FAQ</p>
-        <h2 class="sec-title" id="faq-title">Questions, <span class="gold-text">answered.</span></h2>
-        <div class="faq">
-          <details><summary>What is Kalantra?</summary><p>Kalantra is an upcoming AI-powered creative intelligence platform, designed as one studio for AI image generation and editing, AI video generation and editing, AI voice and music generation, and audio processing, all guided by an intelligent AI assistant.</p></details>
-          <details><summary>What is Tantra AI?</summary><p>Tantra is the AI assistant of Kalantra, the intelligence meant to connect the whole studio. It is planned to power intelligent creative workflows across the platform.</p></details>
-          <details><summary>What can I create with Kalantra?</summary><p>Kalantra is planned to support images, videos, voiceovers, music, sound effects and speech-to-text transcripts, along with intelligent workflows that connect them into one creative process.</p></details>
-          <details><summary>Who can use Kalantra?</summary><p>Kalantra is being designed for content creators, filmmakers, designers, startups, businesses and creative professionals: anyone who wants to turn an idea into finished work.</p></details>
-          <details><summary>When will Kalantra launch?</summary><p>Kalantra is coming soon. A launch date has not been announced yet. Join the early access list above and you will hear from us when there is news.</p></details>
-          <details><summary>Will Kalantra support image, video, and audio editing?</summary><p>Yes. Image editing, video editing and audio processing are all part of the planned Kalantra creative studio. These are planned capabilities and are coming soon.</p></details>
+      <div class="sec-inner sec-narrow">
+        <div data-anim="up">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="sec-title" id="faq-title">Questions, <span class="gold-text">answered.</span></h2>
         </div>
-        <p style="margin-top:26px"><a class="text-link" href="faq/">See all questions →</a></p>
-      </div>
-    </section>
-
-    <!-- Early access list -->
-    <section class="sec" id="waitlist" aria-labelledby="wl-title">
-      <div class="sec-inner sec-narrow zoomin">
-        <p class="eyebrow">EARLY ACCESS</p>
-        <h2 class="sec-title" id="wl-title">Be the first <span class="gold-text">to know.</span></h2>
-        <p class="sec-lead">Kalantra is coming soon. Leave your email and we will let you know when there is news.</p>
-        <form class="waitlist-form mailform" id="waitlistForm" data-kind="waitlist" data-subject="Kalantra early access request" novalidate>
-          <label class="sr" for="wlEmail">Email address</label>
-          <input id="wlEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
-          <input class="hp" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="button button-gold" type="submit">Join the list <span>↗</span></button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
-        <p class="fine">We only use your email to tell you about Kalantra. Read our <a class="text-link" href="privacy/">Privacy Policy</a>.</p>
+        <div class="faq">
+          <details data-anim="up"><summary>What is Kalantra?</summary><p>Kalantra is an upcoming AI-powered creative intelligence platform, designed as one studio for image generation and editing, video generation and editing, voice and music generation, and audio processing, guided by an intelligent assistant.</p></details>
+          <details data-anim="up"><summary>What is Tantra AI?</summary><p>Tantra is the AI assistant of Kalantra, the intelligence meant to connect the whole studio. It is planned to power creative workflows across the platform.</p></details>
+          <details data-anim="up"><summary>What can I create with Kalantra?</summary><p>Kalantra is planned to support images, videos, voiceovers, music, sound effects and speech-to-text transcripts, with workflows that connect them into one creative process.</p></details>
+          <details data-anim="up"><summary>Who can use Kalantra?</summary><p>Kalantra is being designed for content creators, filmmakers, designers, startups, businesses and creative professionals: anyone who wants to turn an idea into finished work.</p></details>
+          <details data-anim="up"><summary>When will Kalantra launch?</summary><p>A launch date has not been announced yet. Join the early access list at the top of the home page and you will hear from us when there is news.</p></details>
+          <details data-anim="up"><summary>Will Kalantra support image, video, and audio editing?</summary><p>Yes. Image editing, video editing and audio processing are all part of the planned Kalantra creative studio.</p></details>
+        </div>
+        <p class="actions" data-anim="up"><a class="copy" href="faq/">See all questions <span class="arr" aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
     <!-- Contact -->
     <section class="contact-strip" id="contact" aria-labelledby="contact-title">
-      <div class="contact-strip-inner zoomin">
+      <div class="contact-strip-inner" data-anim="up">
         <p class="oracle-kicker">GET IN TOUCH</p>
         <h2 class="contact-strip-title" id="contact-title">Let's <span class="gold-text">talk.</span></h2>
-        <form class="inquiry" id="contactForm" novalidate>
+        <form class="inquiry" id="contactForm" action="mailto:dhanyasipremsagar@gmail.com?cc=navneetrajraghuvanshi@gmail.com" method="post" enctype="text/plain" novalidate>
           <label for="cfName">Name<input id="cfName" name="name" type="text" autocomplete="name" required placeholder="Your name"></label>
           <label for="cfPhone">Phone number<input id="cfPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+91 98765 43210"></label>
           <label for="cfMsg">Message / inquiry<textarea id="cfMsg" name="message" rows="4" required placeholder="What would you like to ask or build?"></textarea></label>
           <input class="hp" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="button button-gold" type="submit">Send inquiry <span>↗</span></button>
+          <button class="button button-gold" type="submit">Send inquiry <span class="arr" aria-hidden="true">→</span></button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
         <p class="or-line">Or write to us directly</p>
@@ -428,7 +424,7 @@
             <p class="role">Founder</p>
             <p class="person-mail">dhanyasipremsagar@gmail.com</p>
             <div class="person-actions">
-              <a class="button button-gold" href="mailto:dhanyasipremsagar@gmail.com">Email <span>↗</span></a>
+              <a class="button button-gold" href="mailto:dhanyasipremsagar@gmail.com">Email <span class="arr" aria-hidden="true">→</span></a>
               <button class="copy" type="button" data-copy="dhanyasipremsagar@gmail.com">Copy address</button>
               <a class="social-icon" href="https://www.linkedin.com/in/dhanyasi-prem-sagar-326999307/" target="_blank" rel="noopener noreferrer" aria-label="Dhanyasi Prem Sagar on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
             </div>
@@ -439,7 +435,7 @@
             <p class="role">COO</p>
             <p class="person-mail">navneetrajraghuvanshi@gmail.com</p>
             <div class="person-actions">
-              <a class="button button-gold" href="mailto:navneetrajraghuvanshi@gmail.com">Email <span>↗</span></a>
+              <a class="button button-gold" href="mailto:navneetrajraghuvanshi@gmail.com">Email <span class="arr" aria-hidden="true">→</span></a>
               <button class="copy" type="button" data-copy="navneetrajraghuvanshi@gmail.com">Copy address</button>
               <a class="social-icon" href="https://www.linkedin.com/in/navneet-raj-/" target="_blank" rel="noopener noreferrer" aria-label="Navneet Raj on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
             </div>
@@ -451,10 +447,412 @@
   </main>
 
   <footer class="footer">
-    <span>© <span id="year"></span> Kalantra. All rights reserved.</span>
-    <nav class="footer-nav" aria-label="Footer"><a href="about/">About</a><a href="#capabilities">Capabilities</a><a href="use-cases/">Use cases</a><a href="#faq">FAQ</a><a href="insights/">Insights</a><a href="careers/">Careers</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a></nav>
-    <a href="#top" class="back-top">BACK TO TOP ↑</a>
+    <div class="footer-inner" data-anim="fade">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#top"><img src="assets/kalantra-emblem-sm.webp" alt="" width="46" height="51" loading="lazy">KALANTRA</a>
+        <p class="footer-parent">A Lens and Logic Company</p>
+        <p class="footer-about">An upcoming creative intelligence platform for image, video, audio, voice and music.</p>
+      </div>
+      <nav aria-label="Footer: explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="about/">Our Vision</a></li>
+          <li><a href="#capabilities">Platform</a></li>
+          <li><a href="#studios">Explore Studios</a></li>
+          <li><a href="use-cases/">Creative Ecosystem</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer: company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="careers/">Career</a></li>
+          <li><a href="contact/">Contact</a></li>
+          <li><a href="faq/">FAQ</a></li>
+          <li><a href="insights/">Insights</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h2>Contact</h2>
+        <ul>
+          <li><a class="mail" href="mailto:dhanyasipremsagar@gmail.com">dhanyasipremsagar@gmail.com</a></li>
+          <li><a class="mail" href="mailto:navneetrajraghuvanshi@gmail.com">navneetrajraghuvanshi@gmail.com</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h2>Social</h2>
+        <ul class="social-links">
+            <li data-tip="LinkedIn"><a class="social-link" data-social="linkedin" href="https://www.linkedin.com/company/kalantra/home/" target="_blank" rel="noopener noreferrer" aria-label="Kalantra on LinkedIn (opens in a new tab)"><svg class="social-ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a></li>
+            <li data-tip="Instagram: not linked yet"><button type="button" class="social-link" data-social="instagram" data-name="Instagram" aria-label="Instagram: official link not added yet"><svg class="social-ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></button></li>
+            <li data-tip="X: not linked yet"><button type="button" class="social-link" data-social="x" data-name="X" aria-label="X: official link not added yet"><svg class="social-ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></button></li>
+            <li data-tip="YouTube: not linked yet"><button type="button" class="social-link" data-social="youtube" data-name="YouTube" aria-label="YouTube: official link not added yet"><svg class="social-ico" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></svg></button></li>
+          </ul>
+        <p class="social-note ka-sr" role="status"></p>
+      </div>
+    </div>
+    <div class="footer-address" data-anim="fade">
+      <span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 21.5s-7-6.1-7-11.5a7 7 0 0 1 14 0c0 5.4-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+      <div>
+        <h2>Company address</h2>
+        <address><strong>Sudha and Shankar Innovation Hub</strong><span>Nirmaan, Indian Institute of Technology Madras,</span><span>Chennai&nbsp;–&nbsp;600036, Tamil Nadu, India.</span></address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Kalantra, a Lens and Logic company. All rights reserved.</span>
+      <a class="copy" href="#top">Back to top <span class="arr arr-up" aria-hidden="true">↑</span></a>
+    </div>
   </footer>
+  <dialog class="detail" id="detail-problem" aria-labelledby="detail-problem-title">
+    <div class="detail-bar"><a class="detail-back" href="#about"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <p class="eyebrow">The problem</p>
+      <h2 class="detail-title" id="detail-problem-title">Creative work is scattered</h2>
+      <p class="detail-status">The problem Kalantra is being built to address.</p>
+      <div class="detail-text">
+        <p>Most creative work moves through many separate tools. An image comes from one place, the edit from another, the voiceover from a third and the music from somewhere else.</p>
+        <p>Each step means exporting, importing and learning a different interface. The idea has to be explained again every time it changes hands.</p>
+      </div>
+      <section class="detail-role">
+        <h3>Purpose and role in Kalantra</h3>
+        <p>This is the starting point for the platform. Kalantra is planned as one connected studio, so that more of your time goes into the work and less into moving it between tools.</p>
+      </section>
+      <section>
+        <h3>Where the friction shows up</h3>
+        <ul class="detail-points">
+          <li><h4>Separate tools</h4><p>Pictures, edits, voice and music are often made in different places.</p></li>
+          <li><h4>Repeated handoffs</h4><p>Files are exported and imported between one step and the next.</p></li>
+          <li><h4>Many interfaces</h4><p>Every tool asks you to learn its own way of working.</p></li>
+          <li><h4>A broken thread</h4><p>The original intention can get lost along the way.</p></li>
+        </ul>
+      </section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="about/#problem">Our Vision <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="use-cases/">Creative Ecosystem <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-vision" aria-labelledby="detail-vision-title">
+    <div class="detail-bar"><a class="detail-back" href="#about"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <p class="eyebrow">The vision</p>
+      <h2 class="detail-title" id="detail-vision-title">Tools that understand intent</h2>
+      <p class="detail-status">A direction for the product. Kalantra is still in development.</p>
+      <div class="detail-text">
+        <p>The vision is creative software that listens to the way you describe an idea and helps you shape it.</p>
+        <p>Whether you shape content, films, designs or products, Kalantra aims to let you create more and manage less.</p>
+      </div>
+      <section class="detail-role">
+        <h3>Purpose and role in Kalantra</h3>
+        <p>Tantra, the planned assistant, is where this vision is meant to take shape: the place where an idea starts and from where each tool is guided.</p>
+      </section>
+      <section>
+        <h3>What the vision means</h3>
+        <ul class="detail-points">
+          <li><h4>Listen</h4><p>Describe what you imagine in your own words: a sentence, a mood or a full brief.</p></li>
+          <li><h4>Interpret</h4><p>Turn that description into clear creative direction.</p></li>
+          <li><h4>Respond</h4><p>Help shape the result and refine it until it feels right.</p></li>
+          <li><h4>Stay focused</h4><p>Spend more time on the work and less on managing it.</p></li>
+        </ul>
+      </section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="about/#vision">Our Vision <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="about/#building">The technology ecosystem <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-difference" aria-labelledby="detail-difference-title">
+    <div class="detail-bar"><a class="detail-back" href="#about"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <p class="eyebrow">The difference</p>
+      <h2 class="detail-title" id="detail-difference-title">Connected from the start</h2>
+      <p class="detail-status">Planned. Kalantra is still in development.</p>
+      <div class="detail-text">
+        <p>Kalantra is planned as one connected environment rather than a shelf of separate generators.</p>
+        <p>Image, video and sound are planned as parts of the same workspace, with Tantra guiding a project from one stage to the next.</p>
+      </div>
+      <section class="detail-role">
+        <h3>Purpose and role in Kalantra</h3>
+        <p>The connection between studios is central to the platform. The aim is for one brief to travel through the whole studio without being rebuilt at each step.</p>
+      </section>
+      <section>
+        <h3>How it is meant to differ</h3>
+        <ul class="detail-points">
+          <li><h4>One environment</h4><p>Image, video, audio, voice and music planned in one place.</p></li>
+          <li><h4>One brief</h4><p>A single idea can grow into visuals, video, voiceover, soundtrack and transcript.</p></li>
+          <li><h4>A guiding assistant</h4><p>Tantra is meant to keep hold of your intention as the work moves.</p></li>
+          <li><h4>Planned flow</h4><p>Your idea, key visuals, video, voice and music, then transcript.</p></li>
+        </ul>
+      </section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="about/#different">What makes it different <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="about/#together">How the workflows connect <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-workspace" aria-labelledby="detail-workspace-title">
+    <div class="detail-bar"><a class="detail-back" href="#capabilities"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="4"/><path d="M3 12h26M12 12v15"/></svg></span>
+      <p class="eyebrow">Platform capability</p>
+      <h2 class="detail-title" id="detail-workspace-title">One connected workspace</h2>
+      <p class="detail-status">Planned capability. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Kalantra is being designed as one place for visual, motion and sound work, instead of a set of unrelated apps.</p><p>A project is meant to stay where it started while it grows from a first picture into footage and sound.</p></div>
+      <section><h3>How it is planned to work</h3><ol class="detail-steps"><li><h4>Start a project</h4><p>Begin with an idea in the workspace rather than in a particular tool.</p></li><li><h4>Open the studio you need</h4><p>Move between the image, video, audio and voice and music studios.</p></li><li><h4>Keep building</h4><p>Carry what you have made into the next medium without leaving the platform.</p></li></ol></section>
+      <section class="detail-role"><h3>Purpose</h3><p>To remove the exporting, importing and relearning that sits between separate creative tools.</p></section>
+      <section><h3>Benefits it aims for</h3><ul class="detail-points"><li><h4>Fewer handoffs</h4><p>Less moving of files from one app to another.</p></li><li><h4>One way of working</h4><p>A single environment to learn.</p></li><li><h4>Everything in view</h4><p>The parts of a project stay together.</p></li><li><h4>A steady thread</h4><p>The idea is less likely to be lost between steps.</p></li></ul></section>
+      <section><h3>Example creative workflows</h3><ul class="detail-points"><li><h4>A product announcement</h4><p>A key visual, a short video and a soundtrack for the same launch.</p></li><li><h4>A story episode</h4><p>Artwork, footage and narration prepared side by side.</p></li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="use-cases/">Explore the studios <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/image-studio/">AI Image Studio <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/video-studio/">AI Video Studio <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-intent" aria-labelledby="detail-intent-title">
+    <div class="detail-bar"><a class="detail-back" href="#capabilities"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></svg></span>
+      <p class="eyebrow">Platform capability</p>
+      <h2 class="detail-title" id="detail-intent-title">Direction from intent</h2>
+      <p class="detail-status">Planned capability. Kalantra is still in development.</p>
+      <div class="detail-text"><p>You should be able to say what you imagine in your own words, without first translating it into settings and menus.</p><p>Tantra, the planned assistant, is meant to turn that description into clear creative direction.</p></div>
+      <section><h3>How it is planned to work</h3><ol class="detail-steps"><li><h4>Describe the idea</h4><p>A sentence, a mood or a full brief.</p></li><li><h4>Tantra interprets it</h4><p>The description is planned to become a clear direction for the work.</p></li><li><h4>Adjust the direction</h4><p>Say what should change and refine from there.</p></li></ol></section>
+      <section class="detail-role"><h3>Purpose</h3><p>To let the starting point be your intention, so that more of your attention goes to the idea itself.</p></section>
+      <section><h3>Benefits it aims for</h3><ul class="detail-points"><li><h4>A gentle start</h4><p>No need to know a technical vocabulary first.</p></li><li><h4>Clearer briefs</h4><p>A loose thought can take a definite shape.</p></li><li><h4>Creative control</h4><p>You decide what stays and what changes.</p></li><li><h4>Consistency</h4><p>The same intention can guide later steps.</p></li></ul></section>
+      <section><h3>Example creative workflows</h3><ul class="detail-points"><li><h4>From a mood</h4><p>Describe a calm early-morning feeling and use it to direct the visuals and music.</p></li><li><h4>From a brief</h4><p>Give the goal and audience of a campaign and shape a direction for its pieces.</p></li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="#tantra-ai">About Tantra <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="about/#vision">Our Vision <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-belongs" aria-labelledby="detail-belongs-title">
+    <div class="detail-bar"><a class="detail-back" href="#capabilities"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="11" cy="11" r="7"/><rect x="14" y="14" width="14" height="14" rx="3"/></svg></span>
+      <p class="eyebrow">Platform capability</p>
+      <h2 class="detail-title" id="detail-belongs-title">Work that belongs together</h2>
+      <p class="detail-status">Planned capability. Kalantra is still in development.</p>
+      <div class="detail-text"><p>A single idea often needs several pieces. Kalantra is planned so that images, video, voiceover, music and sound effects can share one brief.</p><p>The aim is a set of work that reads as one project, not five separate requests.</p></div>
+      <section><h3>How it is planned to work</h3><ol class="detail-steps"><li><h4>Write one brief</h4><p>Set out the idea once.</p></li><li><h4>Make the pieces</h4><p>Create each medium from that same starting point.</p></li><li><h4>Review them as a set</h4><p>Check that look and sound agree, then refine.</p></li></ol></section>
+      <section class="detail-role"><h3>Purpose</h3><p>To keep one intention running through every medium a project uses.</p></section>
+      <section><h3>Benefits it aims for</h3><ul class="detail-points"><li><h4>Matching pieces</h4><p>Visuals and sound drawn from the same idea.</p></li><li><h4>Less repetition</h4><p>The brief is not rebuilt for each step.</p></li><li><h4>Easier changes</h4><p>A change of direction has one clear source.</p></li><li><h4>A fuller result</h4><p>One idea can travel further.</p></li></ul></section>
+      <section><h3>Example creative workflows</h3><ul class="detail-points"><li><h4>A campaign set</h4><p>Key visuals, a video, a voiceover and a soundtrack for one message.</p></li><li><h4>A short film concept</h4><p>Concept images, a scene in motion and the effects that go with it.</p></li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="capabilities/voice-and-music/">AI Voice and Music <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/audio-studio/">AI Audio Studio <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="use-cases/">Creative Ecosystem <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-refine-built" aria-labelledby="detail-refine-built-title">
+    <div class="detail-bar"><a class="detail-back" href="#capabilities"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 9h22M5 23h22"/><circle cx="12" cy="9" r="3.2"/><circle cx="21" cy="23" r="3.2"/></svg></span>
+      <p class="eyebrow">Platform capability</p>
+      <h2 class="detail-title" id="detail-refine-built-title">Refinement built in</h2>
+      <p class="detail-status">Planned capability. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Making something is rarely finished at the first attempt. Image editing, video editing and audio processing are planned to sit beside creation.</p><p>Improving a piece is meant to be part of making it, not a separate job in another program.</p></div>
+      <section><h3>How it is planned to work</h3><ol class="detail-steps"><li><h4>Create a first version</h4><p>Start with an image, a clip or a recording.</p></li><li><h4>Edit in place</h4><p>Adjust pictures, cut and shape footage, or clean and balance sound.</p></li><li><h4>Carry it forward</h4><p>Use the refined piece in the next step of the project.</p></li></ol></section>
+      <section class="detail-role"><h3>Purpose</h3><p>To close the gap between a first result and a finished one.</p></section>
+      <section><h3>Benefits it aims for</h3><ul class="detail-points"><li><h4>Iterate freely</h4><p>Try a change without starting over.</p></li><li><h4>Polish where you work</h4><p>No separate editing app to move into.</p></li><li><h4>Better pieces downstream</h4><p>Later steps build on the improved version.</p></li><li><h4>Your judgement leads</h4><p>You decide when it is right.</p></li></ul></section>
+      <section><h3>Example creative workflows</h3><ul class="detail-points"><li><h4>Tidy a key visual</h4><p>Extend and polish a picture before it becomes part of a video.</p></li><li><h4>Improve a voice recording</h4><p>Balance the sound before adding music under it.</p></li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="capabilities/image-studio/">AI Image Studio <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/video-studio/">AI Video Studio <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/audio-studio/">AI Audio Studio <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-words" aria-labelledby="detail-words-title">
+    <div class="detail-bar"><a class="detail-back" href="#capabilities"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 7h24v15H14l-7 6v-6H4z"/><path d="M10 13h12M10 17h7"/></svg></span>
+      <p class="eyebrow">Platform capability</p>
+      <h2 class="detail-title" id="detail-words-title">Words and sound</h2>
+      <p class="detail-status">Planned capability. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Much creative work begins or ends as speech. Speech-to-text is planned to turn what is spoken into written text.</p><p>That text is meant to stay useful: something you can keep working with inside the project.</p></div>
+      <section><h3>How it is planned to work</h3><ol class="detail-steps"><li><h4>Bring spoken audio</h4><p>A narration, an interview or a voice note.</p></li><li><h4>Turn it into text</h4><p>The planned tool writes out what was said.</p></li><li><h4>Work with the words</h4><p>Use the transcript for captions, notes or new writing.</p></li></ol></section>
+      <section class="detail-role"><h3>Purpose</h3><p>To connect what is heard with what is written, in both directions, alongside the planned voice generator that speaks written words.</p></section>
+      <section><h3>Benefits it aims for</h3><ul class="detail-points"><li><h4>Easier reuse</h4><p>Recorded material becomes readable.</p></li><li><h4>Caption groundwork</h4><p>A starting text for your video captions.</p></li><li><h4>A written record</h4><p>Keep track of what was said.</p></li><li><h4>New pieces</h4><p>Rework speech into written content.</p></li></ul></section>
+      <section><h3>Example creative workflows</h3><ul class="detail-points"><li><h4>Interview to outline</h4><p>Transcribe a conversation and pick out the points for a video.</p></li><li><h4>Voice note to brief</h4><p>Speak an idea and keep it as text.</p></li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="capabilities/audio-studio/#speech-to-text">Speech-to-text <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/voice-and-music/">AI Voice and Music <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-guided" aria-labelledby="detail-guided-title">
+    <div class="detail-bar"><a class="detail-back" href="#capabilities"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="6" cy="8" r="3"/><circle cx="26" cy="16" r="3"/><circle cx="8" cy="26" r="3"/><path d="M9 8c9 0 6 8 14 8M23 17c-7 1-6 9-12 9"/></svg></span>
+      <p class="eyebrow">Platform capability</p>
+      <h2 class="detail-title" id="detail-guided-title">Guided workflows</h2>
+      <p class="detail-status">Planned capability. Kalantra is still in development.</p>
+      <div class="detail-text"><p>A workflow is the path from a first spark to a finished piece. Kalantra is planned to help carry a project along that path.</p><p>Tantra is meant to suggest the shape of the journey while you stay in charge of it.</p></div>
+      <section><h3>How it is planned to work</h3><ol class="detail-steps"><li><h4>Set the goal</h4><p>Say what you want to end up with.</p></li><li><h4>Move stage by stage</h4><p>For example: idea, key visuals, video, voice and music, transcript.</p></li><li><h4>Refine at any stage</h4><p>Go back, adjust and continue.</p></li></ol></section>
+      <section class="detail-role"><h3>Purpose</h3><p>To make a multi-step creative project easier to start and easier to finish.</p></section>
+      <section><h3>Benefits it aims for</h3><ul class="detail-points"><li><h4>A clear next step</h4><p>Less wondering what to do after the first result.</p></li><li><h4>Connected stages</h4><p>Each stage builds on the one before.</p></li><li><h4>Room to revise</h4><p>Change course without losing the project.</p></li><li><h4>More finished work</h4><p>Ideas are less likely to stall halfway.</p></li></ul></section>
+      <section><h3>Example creative workflows</h3><ul class="detail-points"><li><h4>Social video</h4><p>From a one-line idea to visuals, a clip and a soundtrack.</p></li><li><h4>Narrated explainer</h4><p>From a script to images, a voiceover and a written transcript.</p></li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="about/#together">How workflows connect <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="#tantra-ai">About Tantra <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-describe" aria-labelledby="detail-describe-title">
+    <div class="detail-bar"><a class="detail-back" href="#how"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><b>01</b></span>
+      <p class="eyebrow">How it is planned to work · Step 1 of 3</p>
+      <h2 class="detail-title" id="detail-describe-title">Describe</h2>
+      <p class="detail-status">Planned workflow. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Everything starts with telling Tantra what you imagine. You are not expected to arrive with a finished plan.</p></div>
+      <section><h3>Ways to share an idea</h3><ul class="detail-points"><li><h4>A sentence</h4><p>One line is enough to begin, such as a subject and what happens to it.</p></li><li><h4>A mood</h4><p>The feeling you want: warm, tense, playful or quiet.</p></li><li><h4>A concept</h4><p>A theme or thought you want to explore visually or through sound.</p></li><li><h4>A complete brief</h4><p>Goal, audience, style and the pieces you need.</p></li></ul></section>
+      <section class="detail-role"><h3>Role in Kalantra</h3><p>Description sets the direction for the studios that follow. Tantra is planned to turn your words into clear creative direction.</p></section>
+      <section><h3>What happens next</h3><ol class="detail-steps"><li><h4>You describe</h4><p>In your own words.</p></li><li><h4>The direction takes shape</h4><p>Planned to be interpreted by Tantra.</p></li><li><h4>You confirm or change it</h4><p>Then move on to Create.</p></li></ol></section>
+      <section><h3>For example</h3><ul class="detail-list"><li>“A lantern festival by a river at dusk.”</li><li>“Something hopeful and unhurried for the opening of our story.”</li><li>“A short announcement for a new product, with a key visual, a clip and a voiceover.”</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="#tantra-ai">About Tantra <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="faq/">Common questions <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-create" aria-labelledby="detail-create-title">
+    <div class="detail-bar"><a class="detail-back" href="#how"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><b>02</b></span>
+      <p class="eyebrow">How it is planned to work · Step 2 of 3</p>
+      <h2 class="detail-title" id="detail-create-title">Create</h2>
+      <p class="detail-status">Planned workflow. Kalantra is still in development.</p>
+      <div class="detail-text"><p>The planned creative studios help turn your idea into pictures, motion and sound, all in one creative environment.</p></div>
+      <section><h3>The planned studios</h3><ul class="detail-points"><li><h4>Image</h4><p>Generate a picture from your words.</p></li><li><h4>Video</h4><p>Turn an idea, a script or an image into moving footage.</p></li><li><h4>Audio</h4><p>Create sound effects and process recorded sound.</p></li><li><h4>Voice and Music</h4><p>Generate spoken voice and music to fit the work.</p></li></ul></section>
+      <section class="detail-role"><h3>Role in Kalantra</h3><p>Create is where one direction becomes several pieces. Because the studios are planned as parts of one platform, the pieces can share a brief.</p></section>
+      <section><h3>How a piece can grow</h3><ol class="detail-steps"><li><h4>Pictures first</h4><p>Explore the look with images.</p></li><li><h4>Then motion</h4><p>Bring a chosen visual or scene to life.</p></li><li><h4>Then sound</h4><p>Add voice, music and effects that belong to it.</p></li></ol></section>
+      <section><h3>For example</h3><ul class="detail-list"><li>A key visual becomes the starting frame of a video.</li><li>A written script becomes a narration with music underneath.</li><li>A described atmosphere becomes a layer of sound effects for a scene.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="capabilities/image-studio/">AI Image Studio <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/video-studio/">AI Video Studio <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/voice-and-music/">AI Voice and Music <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-refine" aria-labelledby="detail-refine-title">
+    <div class="detail-bar"><a class="detail-back" href="#how"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><b>03</b></span>
+      <p class="eyebrow">How it is planned to work · Step 3 of 3</p>
+      <h2 class="detail-title" id="detail-refine-title">Refine</h2>
+      <p class="detail-status">Planned workflow. Kalantra is still in development.</p>
+      <div class="detail-text"><p>A first result is a starting point. You are meant to edit until it feels right, then carry it across the other media.</p></div>
+      <section><h3>What you can refine</h3><ul class="detail-points"><li><h4>Images</h4><p>Adjust, extend and polish with image editing.</p></li><li><h4>Video</h4><p>Cut, refine and shape footage with intelligent assistance.</p></li><li><h4>Sound</h4><p>Clean up, balance and improve recorded audio.</p></li><li><h4>Direction</h4><p>Change the brief itself and take another pass.</p></li></ul></section>
+      <section class="detail-role"><h3>Role in Kalantra</h3><p>Refine keeps improvement inside the same environment as creation, so finishing a piece does not mean moving it elsewhere.</p></section>
+      <section><h3>A refining loop</h3><ol class="detail-steps"><li><h4>Look and listen</h4><p>Compare the result with what you intended.</p></li><li><h4>Say or make the change</h4><p>Edit the piece or adjust the direction.</p></li><li><h4>Carry it forward</h4><p>Use the improved version in the rest of the project.</p></li></ol></section>
+      <section><h3>For example</h3><ul class="detail-list"><li>Soften the colours of a visual and reuse it in the video.</li><li>Shorten a clip so it matches the length of the narration.</li><li>Balance a voice recording so music does not cover it.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="capabilities/image-studio/#image-editing">Image editing <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/video-studio/#ai-video-editing">AI video editing <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/audio-studio/#ai-audio-processing">AI audio processing <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-content-creators" aria-labelledby="detail-content-creators-title">
+    <div class="detail-bar"><a class="detail-back" href="#audience"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="6" width="26" height="20" rx="4"/><path d="M13 11.5l8 4.5-8 4.5z"/></svg></span>
+      <p class="eyebrow">Creative ecosystem</p>
+      <h2 class="detail-title" id="detail-content-creators-title">Content creators</h2>
+      <p class="detail-status">Planned support. Kalantra is still in development.</p>
+      <div class="detail-text"><p>People who publish regularly for their own channels: video makers, podcasters, and writers and artists who share their work online.</p></div>
+      <section><h3>Creative needs and challenges</h3><ul class="detail-list"><li>A steady schedule, with a new idea needed every time.</li><li>Visuals, video, sound and captions for a single post.</li><li>Often working alone, with little time to switch tools.</li></ul></section>
+      <section class="detail-role"><h3>How Kalantra is planned to support you</h3><p>One idea is planned to grow into a video, a voiceover, a soundtrack and a written transcript in the same place, so a post can be prepared as one project.</p></section>
+      <section><h3>Relevant use cases</h3><ul class="detail-points"><li><h4>Channel video</h4><p>Footage, voice and music for an episode.</p></li><li><h4>Thumbnails and artwork</h4><p>Generate and edit images for each release.</p></li><li><h4>Captions and show notes</h4><p>Start from a speech-to-text transcript.</p></li><li><h4>Repurposing</h4><p>Turn one recording into new written and visual pieces.</p></li></ul></section>
+      <section><h3>Expected benefits</h3><ul class="detail-list"><li>Less time moving between apps.</li><li>A more consistent look and sound.</li><li>More room for the idea itself.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="use-cases/#content-creators">Creator use cases <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/voice-and-music/">AI Voice and Music <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-filmmakers" aria-labelledby="detail-filmmakers-title">
+    <div class="detail-bar"><a class="detail-back" href="#audience"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12h24v15H4zM4 12l-1-6 23-3 1 6M10 5.2l3 5.8M18 4.2l3 5.8"/></svg></span>
+      <p class="eyebrow">Creative ecosystem</p>
+      <h2 class="detail-title" id="detail-filmmakers-title">Filmmakers</h2>
+      <p class="detail-status">Planned support. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Directors, editors, students and small crews telling stories in motion, from short films to longer productions.</p></div>
+      <section><h3>Creative needs and challenges</h3><ul class="detail-list"><li>Communicating a scene before it exists.</li><li>Picture and sound usually built in separate stages and programs.</li><li>Many revisions between a first cut and a final one.</li></ul></section>
+      <section class="detail-role"><h3>How Kalantra is planned to support you</h3><p>Kalantra is planned to bring video generation and editing together with sound effects, music and voice, so picture and sound can take shape side by side.</p></section>
+      <section><h3>Relevant use cases</h3><ul class="detail-points"><li><h4>Visualising a scene</h4><p>Concept images from a script or description.</p></li><li><h4>Moving tests</h4><p>Footage that explores how a moment might play.</p></li><li><h4>Temporary sound</h4><p>Effects, music and voice to judge the rhythm of a cut.</p></li><li><h4>Transcripts</h4><p>Written text of recorded dialogue.</p></li></ul></section>
+      <section><h3>Expected benefits</h3><ul class="detail-list"><li>Ideas can be seen and heard earlier.</li><li>A workflow that runs from the first frame to the final sound.</li><li>Easier experiments before committing.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="use-cases/#filmmakers">Filmmaker use cases <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/video-studio/">AI Video Studio <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-designers" aria-labelledby="detail-designers-title">
+    <div class="detail-bar"><a class="detail-back" href="#audience"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 27l3-9L21 5l6 6-13 13-9 3zM18 8l6 6M5 27l7-7"/></svg></span>
+      <p class="eyebrow">Creative ecosystem</p>
+      <h2 class="detail-title" id="detail-designers-title">Designers</h2>
+      <p class="detail-status">Planned support. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Graphic, brand, product and visual designers who shape how things look.</p></div>
+      <section><h3>Creative needs and challenges</h3><ul class="detail-list"><li>Exploring several directions quickly without losing quality.</li><li>Getting from a rough concept to a polished visual.</li><li>Extending a still idea into motion.</li></ul></section>
+      <section class="detail-role"><h3>How Kalantra is planned to support you</h3><p>You are meant to be able to explore bold ideas freely, then refine them with intelligent image editing, travelling from rough concept to polished visuals inside one studio.</p></section>
+      <section><h3>Relevant use cases</h3><ul class="detail-points"><li><h4>Concept exploration</h4><p>Generate different treatments of one idea.</p></li><li><h4>Precise refinement</h4><p>Adjust, extend and polish a chosen image.</p></li><li><h4>Motion studies</h4><p>Take a still design into video.</p></li><li><h4>Presentation pieces</h4><p>Pair visuals with sound for a walkthrough.</p></li></ul></section>
+      <section><h3>Expected benefits</h3><ul class="detail-list"><li>Wider exploration early on.</li><li>Editing next to generation.</li><li>A smoother path from still to motion.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="use-cases/#designers">Designer use cases <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/image-studio/">AI Image Studio <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-startups" aria-labelledby="detail-startups-title">
+    <div class="detail-bar"><a class="detail-back" href="#audience"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3c6 4 8 10 6 17H10C8 13 10 7 16 3zM10 17l-5 5v4l6-3M22 17l5 5v4l-6-3M13 24l3 5 3-5"/><circle cx="16" cy="12" r="2.6"/></svg></span>
+      <p class="eyebrow">Creative ecosystem</p>
+      <h2 class="detail-title" id="detail-startups-title">Startups</h2>
+      <p class="detail-status">Planned support. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Founders and small early-stage teams building a young brand, usually without a full creative department.</p></div>
+      <section><h3>Creative needs and challenges</h3><ul class="detail-list"><li>Brand and marketing content is needed early, with few people to make it.</li><li>A dozen separate tools to learn and manage.</li><li>Keeping the look, voice and sound of a new brand consistent.</li></ul></section>
+      <section class="detail-role"><h3>How Kalantra is planned to support you</h3><p>Kalantra is planned as a single place for images, video and audio, where a young brand can be given its look, its voice and its sound.</p></section>
+      <section><h3>Relevant use cases</h3><ul class="detail-points"><li><h4>Launch material</h4><p>Visuals and a short video for an announcement.</p></li><li><h4>Product explainer</h4><p>A clear clip with narration.</p></li><li><h4>Social content</h4><p>Regular pieces from one brief.</p></li><li><h4>Brand sound</h4><p>Music and voice to accompany your videos.</p></li></ul></section>
+      <section><h3>Expected benefits</h3><ul class="detail-list"><li>Less tool juggling.</li><li>Content a small team can produce itself.</li><li>A more unified early identity.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="use-cases/#startups">Startup use cases <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="#capabilities">The platform <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-businesses" aria-labelledby="detail-businesses-title">
+    <div class="detail-bar"><a class="detail-back" href="#audience"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 28V8l12-4v24M17 12h10v16M3 28h26M9 12h4M9 17h4M9 22h4M21 17h2M21 22h2"/></svg></span>
+      <p class="eyebrow">Creative ecosystem</p>
+      <h2 class="detail-title" id="detail-businesses-title">Businesses</h2>
+      <p class="detail-status">Planned support. Kalantra is still in development.</p>
+      <div class="detail-text"><p>Established organisations and their teams that produce content for products, campaigns and internal or customer communication.</p></div>
+      <section><h3>Creative needs and challenges</h3><ul class="detail-list"><li>A regular flow of polished material.</li><li>Campaigns that span images, video and audio.</li><li>Multi-step work that needs a clear path to completion.</li></ul></section>
+      <section class="detail-role"><h3>How Kalantra is planned to support you</h3><p>Kalantra is being designed to help businesses produce polished creative content, with the Tantra assistant guiding workflows from first idea to finished piece.</p></section>
+      <section><h3>Relevant use cases</h3><ul class="detail-points"><li><h4>Product content</h4><p>Images and video that show what you offer.</p></li><li><h4>Campaign sets</h4><p>Matching pieces that share one brief.</p></li><li><h4>Team communication</h4><p>Narrated clips that explain a change or a process.</p></li><li><h4>Records</h4><p>Transcripts of spoken material.</p></li></ul></section>
+      <section><h3>Expected benefits</h3><ul class="detail-list"><li>Consistency across a campaign.</li><li>A guided route from idea to result.</li><li>One environment for several media.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="use-cases/#businesses">Business use cases <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="contact/">Talk to us <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-creative-professionals" aria-labelledby="detail-creative-professionals-title">
+    <div class="detail-bar"><a class="detail-back" href="#audience"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3l13 7-13 7L3 10zM3 16l13 7 13-7M3 22l13 7 13-7"/></svg></span>
+      <p class="eyebrow">Creative ecosystem</p>
+      <h2 class="detail-title" id="detail-creative-professionals-title">Creative professionals</h2>
+      <p class="detail-status">Planned support. Kalantra is still in development.</p>
+      <div class="detail-text"><p>People whose paid work crosses media: freelancers, studio artists, producers and multidisciplinary creators.</p></div>
+      <section><h3>Creative needs and challenges</h3><ul class="detail-list"><li>Projects that need image, video, audio, voice and music together.</li><li>Keeping a client’s intention intact across many steps.</li><li>Losing time wandering between tools.</li></ul></section>
+      <section class="detail-role"><h3>How Kalantra is planned to support you</h3><p>Image, video, audio, voice and music creation are planned to come together, so you can stay inside one studio through a whole project.</p></section>
+      <section><h3>Relevant use cases</h3><ul class="detail-points"><li><h4>Cross-media commissions</h4><p>Deliver visuals, motion and sound from one brief.</p></li><li><h4>Pitch concepts</h4><p>Show a client a direction before full production.</p></li><li><h4>Sound design</h4><p>Effects and audio processing for your pieces.</p></li><li><h4>Scoring</h4><p>Music made to fit a mood.</p></li></ul></section>
+      <section><h3>Expected benefits</h3><ul class="detail-list"><li>Focus stays on the work.</li><li>Each stage builds on the last.</li><li>One place for the full range of your craft.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="use-cases/#creative-professionals">Professional use cases <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="capabilities/audio-studio/">AI Audio Studio <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-tantra-intent" aria-labelledby="detail-tantra-intent-title">
+    <div class="detail-bar"><a class="detail-back" href="#tantra-ai"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></svg></span>
+      <p class="eyebrow">About Tantra</p>
+      <h2 class="detail-title" id="detail-tantra-intent-title">Understands intent</h2>
+      <p class="detail-status">Planned. Tantra is still under development.</p>
+      <div class="detail-text"><p>Tantra is planned to start from what you mean, not from a list of settings. You say what you want to make the way you would explain it to another person.</p><p>From that description it is meant to work out a creative direction you can read, question and change.</p></div>
+      <section><h3>Ways to describe an idea in your own words</h3><ul class="detail-points"><li><h4>Say what happens</h4><p>“A paper boat drifts past a sleeping town.”</p></li><li><h4>Say how it should feel</h4><p>“Gentle and nostalgic, like a memory.”</p></li><li><h4>Say who it is for</h4><p>“For people hearing about our product for the first time.”</p></li><li><h4>Say what you need</h4><p>“A short video with narration and soft music.”</p></li></ul></section>
+      <section><h3>From your words to creative direction</h3><ol class="detail-steps"><li><h4>Listen</h4><p>Tantra is planned to take in the subject, mood, audience and pieces you mention.</p></li><li><h4>Shape a direction</h4><p>These are meant to become a clear brief for the look, the sound and the pieces to make.</p></li><li><h4>Check with you</h4><p>You confirm it or say what is different. The direction changes with you.</p></li></ol></section>
+      <section class="detail-role"><h3>Role in Kalantra</h3><p>Understanding intent is where a project begins. The direction agreed here is what the studios are planned to work from.</p></section>
+      <section><h3>An illustration of the idea</h3><ul class="detail-list"><li>You might say: “Something hopeful for the opening of our story.”</li><li>A direction could then read: warm early light, a slow opening shot, quiet music that builds.</li><li>This is an example of the intention, not output from a working product.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="#how">Describe, the first step <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="faq/">Common questions <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-tantra-connect" aria-labelledby="detail-tantra-connect-title">
+    <div class="detail-bar"><a class="detail-back" href="#tantra-ai"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="6" cy="8" r="3"/><circle cx="26" cy="16" r="3"/><circle cx="8" cy="26" r="3"/><path d="M9 8c9 0 6 8 14 8M23 17c-7 1-6 9-12 9"/></svg></span>
+      <p class="eyebrow">About Tantra</p>
+      <h2 class="detail-title" id="detail-tantra-connect-title">Connects every tool</h2>
+      <p class="detail-status">Planned. Tantra is still under development.</p>
+      <div class="detail-text"><p>Kalantra is planned to link its image, video, audio, voice and music workflows through Tantra, so they act as parts of one studio.</p><p>The aim is that an idea keeps its identity while it changes form.</p></div>
+      <section><h3>The workflows it brings together</h3><ul class="detail-points"><li><h4>Image</h4><p>Generate and edit the pictures that set the look.</p></li><li><h4>Video</h4><p>Turn an idea, a script or an image into footage, then edit it.</p></li><li><h4>Audio</h4><p>Process recordings, add sound effects and turn speech into text.</p></li><li><h4>Voice and Music</h4><p>Give the piece a spoken voice and a soundtrack.</p></li></ul></section>
+      <section><h3>How one idea can travel</h3><ol class="detail-steps"><li><h4>A description</h4><p>You set out the idea once.</p></li><li><h4>A picture</h4><p>It takes visual form as a key image.</p></li><li><h4>Motion</h4><p>The image or scene becomes footage.</p></li><li><h4>Sound</h4><p>Voice, music and effects are made to match.</p></li><li><h4>Words</h4><p>Speech can be written out as a transcript.</p></li></ol></section>
+      <section class="detail-role"><h3>Purpose</h3><p>Bringing these together is meant to remove the gaps between tools, where time is lost and the original intention can drift.</p></section>
+      <section><h3>Benefits it aims for</h3><ul class="detail-list"><li>The idea does not need explaining again for every medium.</li><li>A change made early can inform what comes after.</li><li>Pieces are more likely to look and sound like one project.</li><li>Fewer separate tools to learn.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="#studios">Explore Studios <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="about/#together">How workflows connect <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+  <dialog class="detail" id="detail-tantra-guide" aria-labelledby="detail-tantra-guide-title">
+    <div class="detail-bar"><a class="detail-back" href="#tantra-ai"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M11 5l-7 7 7 7"/></svg><span>Back</span></a></div>
+    <article class="detail-body">
+      <span class="detail-ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 9h22M5 23h22"/><circle cx="12" cy="9" r="3.2"/><circle cx="21" cy="23" r="3.2"/></svg></span>
+      <p class="eyebrow">About Tantra</p>
+      <h2 class="detail-title" id="detail-tantra-guide-title">Guides the workflow</h2>
+      <p class="detail-status">Planned. Tantra is still under development.</p>
+      <div class="detail-text"><p>A blank page and a long list of tasks can both stall a project. Tantra is planned to suggest a path through it, one step at a time.</p><p>You stay in charge: the guidance is meant to support your choices, not replace them.</p></div>
+      <section><h3>From first idea to finished output</h3><ol class="detail-steps"><li><h4>Start with the idea</h4><p>A sentence, a mood or a brief.</p></li><li><h4>Agree the direction</h4><p>Settle what you are making and how it should feel.</p></li><li><h4>Create the pieces</h4><p>For example key visuals, then video, then voice and music.</p></li><li><h4>Refine</h4><p>Edit until each piece feels right.</p></li><li><h4>Bring it together</h4><p>Finish with a set of pieces, with a transcript where you need one.</p></li></ol></section>
+      <section><h3>How it can help you organise</h3><ul class="detail-points"><li><h4>A visible order</h4><p>Know what comes first and what depends on it.</p></li><li><h4>One step in focus</h4><p>Work on the current piece without holding the whole project in your head.</p></li><li><h4>Room to go back</h4><p>Return to an earlier stage when the idea changes.</p></li><li><h4>A sense of progress</h4><p>See what is done and what is left.</p></li></ul></section>
+      <section class="detail-role"><h3>Role in Kalantra</h3><p>Guidance is what turns a set of studios into a route: it is planned to carry a project from stage to stage.</p></section>
+      <section><h3>For example</h3><ul class="detail-list"><li>A creator preparing an episode could move from outline to artwork, clip, narration and captions.</li><li>A small team preparing a launch could move from brief to key visual, short video and soundtrack.</li></ul></section>
+      <div class="detail-more"><h3>Read more</h3><div><a class="detail-link" href="#how">How it is planned to work <span class="arr" aria-hidden="true">→</span></a><a class="detail-link" href="use-cases/">Creative Ecosystem <span class="arr" aria-hidden="true">→</span></a></div></div>
+    </article>
+  </dialog>
+
   <script src="script.js" defer></script>
+  <script src="assistant-kb.js" defer></script>
+  <script src="assistant.js" defer data-endpoint="/api/chat"></script>
 </body>
 </html>
