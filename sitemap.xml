@@ -2,27 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.kalantra.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.kalantra.com/about/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.kalantra.com/use-cases/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.kalantra.com/careers/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.kalantra.com/contact/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kalantra.com/privacy/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url><loc>https://www.kalantra.com/capabilities/image-studio/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.kalantra.com/capabilities/video-studio/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
